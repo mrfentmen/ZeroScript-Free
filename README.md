@@ -81,6 +81,9 @@ Go to https://chat.deepseek.com (recommended), https://chatgpt.com, https://gemi
 - Generate meshes, materials, and models
 - Browse and insert from the Creator Store
 - Control play-testing
+- Audit every script in the place, and export it to disk so a type checker can see across files
+- Map which script requires which, run in-place Luau tests, and sanity-check generated models
+- Read documentation pages (including JavaScript-rendered ones) when it needs an exact API name
 - **Remember your project across sessions** persistent project memory saved inside your place
 
 ## New in 1.5.5
@@ -99,6 +102,17 @@ Go to https://chat.deepseek.com (recommended), https://chatgpt.com, https://gemi
 - **DeepSeek: the Instant model can now run the agent.** Picking Instant used to leave "Start Roblox agent" spinning forever with no explanation, because only Expert and Vision were accepted. Choose Instant before starting and the session runs on it - much faster than Expert, without the reasoning pass. Images stay off on Instant just like on Expert; the Vision tab remains the only one that can see screenshots.
 - **DeepSeek: a reply written in DeepSeek's own tool-call format no longer kills the turn.** DeepSeek occasionally answers with its internal markup instead of a ZeroScript command. Nothing recognised it, so the tool never ran, the raw tags stayed on screen and the agent stopped dead with you waiting. It is now caught, hidden behind a tool chip like any other command, and DeepSeek is told to rewrite the call properly.
 - **ChatGPT: the bar no longer clips into the composer's rounded corners.**
+
+## New in the tool servers
+
+These ship with the bridge and work on every provider - no extension reload needed for the tools themselves.
+
+- **`audit_place`** - lint and type-check every script in the place in one call, deduplicated, with module/API gaps that the checker cannot see counted separately from real errors.
+- **`export_place`** - copy the place's scripts to `place/` as a Rojo tree plus `sourcemap.json`. The checker then resolves `require` and `game.ReplicatedStorage.*` for real, and `git diff` in `place/` shows exactly what the agent changed.
+- **`script_map`** - the require graph: what a script needs, what needs it, and any cycles.
+- **`run_tests`** - run Luau test modules (`*Spec`, `*Test`, anything in a Tests folder) in Edit mode and report pass/fail per case.
+- **`model_check`** - measure generated geometry: zero-size parts, a model below the world, everything `CanCollide=false`, missing `PrimaryPart`, unsupported parts.
+- **`web_read`** - fetch a documentation page as readable text, rendering JavaScript-heavy pages through a local headless browser.
 
 See [CHANGELOG.md](CHANGELOG.md) for older releases.
 

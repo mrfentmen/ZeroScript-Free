@@ -3,6 +3,26 @@
     "roblox": {
       "command": "launch_studio_mcp.py",
       "args": []
+    },
+    "tasks": {
+      "command": "task_queue_mcp.py",
+      "args": []
+    },
+    "skills": {
+      "command": "skills_mcp.py",
+      "args": []
+    },
+    "luau": {
+      "command": "luau_tools_mcp.py",
+      "args": []
+    },
+    "studio": {
+      "command": "studio_ops_mcp.py",
+      "args": []
+    },
+    "web": {
+      "command": "web_tools_mcp.py",
+      "args": []
     }
   }
 }

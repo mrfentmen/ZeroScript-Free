@@ -1,0 +1,9 @@
+{
+  "name": "Place1",
+  "tree": {
+    "$className": "DataModel",
+    "Workspace": {
+      "$path": "src/Workspace"
+    }
+  }
+}

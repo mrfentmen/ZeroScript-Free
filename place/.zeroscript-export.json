@@ -1,0 +1,381 @@
+{
+ "tool": "export_place",
+ "version": "1.2.0",
+ "place": "Place1",
+ "studio_id": "a222b5f1-9142-494d-9cc2-c34b4e901597",
+ "exported_at": "2026-11-08T07:29:45",
+ "scripts_total": 53,
+ "files": [
+  {
+   "dm": "Workspace.Cutter.qShipManager.qShipManagerLocal",
+   "file": "src/Workspace/Cutter/qShipManager/qShipManagerLocal.client.luau",
+   "class": "LocalScript",
+   "bytes": 4659,
+   "sha1": "3b691ccd20cd924ccd1e011b43b41296ad2cc995"
+  },
+  {
+   "dm": "Workspace.Cutter.qShipManager.EasyConfiguration",
+   "file": "src/Workspace/Cutter/qShipManager/EasyConfiguration.luau",
+   "class": "ModuleScript",
+   "bytes": 4357,
+   "sha1": "2d9303ba0c706033c2b5a18b7583cc4eb3eb6e69"
+  },
+  {
+   "dm": "Workspace.Cutter.qShipManager.Type",
+   "file": "src/Workspace/Cutter/qShipManager/Type.luau",
+   "class": "ModuleScript",
+   "bytes": 6180,
+   "sha1": "d2eeba97c588b5a80a5684a30e4fd86e16e11ab5"
+  },
+  {
+   "dm": "Workspace.Cutter.qShipManager",
+   "file": "src/Workspace/Cutter/qShipManager/init.server.luau",
+   "class": "Script",
+   "bytes": 25778,
+   "sha1": "89bfd4954ac3c54ce378a9d29ddd8e77b8792b07"
+  },
+  {
+   "dm": "Workspace.Cannon.Barrel.CannonScript.ROBLOXPirateCannonScript",
+   "file": "src/Workspace/Cannon/Barrel/CannonScript/ROBLOXPirateCannonScript.client.luau",
+   "class": "LocalScript",
+   "bytes": 712,
+   "sha1": "61231aa9be8a7b74d0df56ae516177b2df1644d6"
+  },
+  {
+   "dm": "Workspace.Cannon.Barrel.CannonScript.CannonballScript",
+   "file": "src/Workspace/Cannon/Barrel/CannonScript/CannonballScript.server.luau",
+   "class": "Script",
+   "bytes": 1463,
+   "sha1": "338d20b1bafcfee18ba1ffccbdaaf43c696eb5ac"
+  },
+  {
+   "dm": "Workspace.Cannon.Barrel.CannonScript",
+   "file": "src/Workspace/Cannon/Barrel/CannonScript/init.server.luau",
+   "class": "Script",
+   "bytes": 2522,
+   "sha1": "ddb2594dc62ab4a987e17e7203181e8f48583ae4"
+  },
+  {
+   "dm": "Workspace.Cannon_2.Barrel.CannonScript.ROBLOXPirateCannonScript",
+   "file": "src/Workspace/Cannon_2/Barrel/CannonScript/ROBLOXPirateCannonScript.client.luau",
+   "class": "LocalScript",
+   "bytes": 712,
+   "sha1": "61231aa9be8a7b74d0df56ae516177b2df1644d6"
+  },
+  {
+   "dm": "Workspace.Cannon_2.Barrel.CannonScript.CannonballScript",
+   "file": "src/Workspace/Cannon_2/Barrel/CannonScript/CannonballScript.server.luau",
+   "class": "Script",
+   "bytes": 1463,
+   "sha1": "338d20b1bafcfee18ba1ffccbdaaf43c696eb5ac"
+  },
+  {
+   "dm": "Workspace.Cannon_2.Barrel.CannonScript",
+   "file": "src/Workspace/Cannon_2/Barrel/CannonScript/init.server.luau",
+   "class": "Script",
+   "bytes": 2522,
+   "sha1": "ddb2594dc62ab4a987e17e7203181e8f48583ae4"
+  },
+  {
+   "dm": "Workspace.Cannon_3.Barrel.CannonScript.ROBLOXPirateCannonScript",
+   "file": "src/Workspace/Cannon_3/Barrel/CannonScript/ROBLOXPirateCannonScript.client.luau",
+   "class": "LocalScript",
+   "bytes": 712,
+   "sha1": "61231aa9be8a7b74d0df56ae516177b2df1644d6"
+  },
+  {
+   "dm": "Workspace.Cannon_3.Barrel.CannonScript.CannonballScript",
+   "file": "src/Workspace/Cannon_3/Barrel/CannonScript/CannonballScript.server.luau",
+   "class": "Script",
+   "bytes": 1463,
+   "sha1": "338d20b1bafcfee18ba1ffccbdaaf43c696eb5ac"
+  },
+  {
+   "dm": "Workspace.Cannon_3.Barrel.CannonScript",
+   "file": "src/Workspace/Cannon_3/Barrel/CannonScript/init.server.luau",
+   "class": "Script",
+   "bytes": 2522,
+   "sha1": "ddb2594dc62ab4a987e17e7203181e8f48583ae4"
+  },
+  {
+   "dm": "Workspace.Cannon_4.Barrel.CannonScript.ROBLOXPirateCannonScript",
+   "file": "src/Workspace/Cannon_4/Barrel/CannonScript/ROBLOXPirateCannonScript.client.luau",
+   "class": "LocalScript",
+   "bytes": 712,
+   "sha1": "61231aa9be8a7b74d0df56ae516177b2df1644d6"
+  },
+  {
+   "dm": "Workspace.Cannon_4.Barrel.CannonScript.CannonballScript",
+   "file": "src/Workspace/Cannon_4/Barrel/CannonScript/CannonballScript.server.luau",
+   "class": "Script",
+   "bytes": 1463,
+   "sha1": "338d20b1bafcfee18ba1ffccbdaaf43c696eb5ac"
+  },
+  {
+   "dm": "Workspace.Cannon_4.Barrel.CannonScript",
+   "file": "src/Workspace/Cannon_4/Barrel/CannonScript/init.server.luau",
+   "class": "Script",
+   "bytes": 2522,
+   "sha1": "ddb2594dc62ab4a987e17e7203181e8f48583ae4"
+  },
+  {
+   "dm": "Workspace.Cannon_5.Barrel.CannonScript.ROBLOXPirateCannonScript",
+   "file": "src/Workspace/Cannon_5/Barrel/CannonScript/ROBLOXPirateCannonScript.client.luau",
+   "class": "LocalScript",
+   "bytes": 712,
+   "sha1": "61231aa9be8a7b74d0df56ae516177b2df1644d6"
+  },
+  {
+   "dm": "Workspace.Cannon_5.Barrel.CannonScript.CannonballScript",
+   "file": "src/Workspace/Cannon_5/Barrel/CannonScript/CannonballScript.server.luau",
+   "class": "Script",
+   "bytes": 1463,
+   "sha1": "338d20b1bafcfee18ba1ffccbdaaf43c696eb5ac"
+  },
+  {
+   "dm": "Workspace.Cannon_5.Barrel.CannonScript",
+   "file": "src/Workspace/Cannon_5/Barrel/CannonScript/init.server.luau",
+   "class": "Script",
+   "bytes": 2522,
+   "sha1": "ddb2594dc62ab4a987e17e7203181e8f48583ae4"
+  },
+  {
+   "dm": "Workspace.Cannon_6.Barrel.CannonScript.ROBLOXPirateCannonScript",
+   "file": "src/Workspace/Cannon_6/Barrel/CannonScript/ROBLOXPirateCannonScript.client.luau",
+   "class": "LocalScript",
+   "bytes": 712,
+   "sha1": "61231aa9be8a7b74d0df56ae516177b2df1644d6"
+  },
+  {
+   "dm": "Workspace.Cannon_6.Barrel.CannonScript.CannonballScript",
+   "file": "src/Workspace/Cannon_6/Barrel/CannonScript/CannonballScript.server.luau",
+   "class": "Script",
+   "bytes": 1463,
+   "sha1": "338d20b1bafcfee18ba1ffccbdaaf43c696eb5ac"
+  },
+  {
+   "dm": "Workspace.Cannon_6.Barrel.CannonScript",
+   "file": "src/Workspace/Cannon_6/Barrel/CannonScript/init.server.luau",
+   "class": "Script",
+   "bytes": 2522,
+   "sha1": "ddb2594dc62ab4a987e17e7203181e8f48583ae4"
+  },
+  {
+   "dm": "Workspace.Cannon_7.Barrel.CannonScript.ROBLOXPirateCannonScript",
+   "file": "src/Workspace/Cannon_7/Barrel/CannonScript/ROBLOXPirateCannonScript.client.luau",
+   "class": "LocalScript",
+   "bytes": 712,
+   "sha1": "61231aa9be8a7b74d0df56ae516177b2df1644d6"
+  },
+  {
+   "dm": "Workspace.Cannon_7.Barrel.CannonScript.CannonballScript",
+   "file": "src/Workspace/Cannon_7/Barrel/CannonScript/CannonballScript.server.luau",
+   "class": "Script",
+   "bytes": 1463,
+   "sha1": "338d20b1bafcfee18ba1ffccbdaaf43c696eb5ac"
+  },
+  {
+   "dm": "Workspace.Cannon_7.Barrel.CannonScript",
+   "file": "src/Workspace/Cannon_7/Barrel/CannonScript/init.server.luau",
+   "class": "Script",
+   "bytes": 2522,
+   "sha1": "ddb2594dc62ab4a987e17e7203181e8f48583ae4"
+  },
+  {
+   "dm": "Workspace.Cannon_8.Barrel.CannonScript.ROBLOXPirateCannonScript",
+   "file": "src/Workspace/Cannon_8/Barrel/CannonScript/ROBLOXPirateCannonScript.client.luau",
+   "class": "LocalScript",
+   "bytes": 712,
+   "sha1": "61231aa9be8a7b74d0df56ae516177b2df1644d6"
+  },
+  {
+   "dm": "Workspace.Cannon_8.Barrel.CannonScript.CannonballScript",
+   "file": "src/Workspace/Cannon_8/Barrel/CannonScript/CannonballScript.server.luau",
+   "class": "Script",
+   "bytes": 1463,
+   "sha1": "338d20b1bafcfee18ba1ffccbdaaf43c696eb5ac"
+  },
+  {
+   "dm": "Workspace.Cannon_8.Barrel.CannonScript",
+   "file": "src/Workspace/Cannon_8/Barrel/CannonScript/init.server.luau",
+   "class": "Script",
+   "bytes": 2522,
+   "sha1": "ddb2594dc62ab4a987e17e7203181e8f48583ae4"
+  },
+  {
+   "dm": "Workspace.Cannon_9.Barrel.CannonScript.ROBLOXPirateCannonScript",
+   "file": "src/Workspace/Cannon_9/Barrel/CannonScript/ROBLOXPirateCannonScript.client.luau",
+   "class": "LocalScript",
+   "bytes": 712,
+   "sha1": "61231aa9be8a7b74d0df56ae516177b2df1644d6"
+  },
+  {
+   "dm": "Workspace.Cannon_9.Barrel.CannonScript.CannonballScript",
+   "file": "src/Workspace/Cannon_9/Barrel/CannonScript/CannonballScript.server.luau",
+   "class": "Script",
+   "bytes": 1463,
+   "sha1": "338d20b1bafcfee18ba1ffccbdaaf43c696eb5ac"
+  },
+  {
+   "dm": "Workspace.Cannon_9.Barrel.CannonScript",
+   "file": "src/Workspace/Cannon_9/Barrel/CannonScript/init.server.luau",
+   "class": "Script",
+   "bytes": 2522,
+   "sha1": "ddb2594dc62ab4a987e17e7203181e8f48583ae4"
+  },
+  {
+   "dm": "Workspace.Cannon_10.Barrel.CannonScript.ROBLOXPirateCannonScript",
+   "file": "src/Workspace/Cannon_10/Barrel/CannonScript/ROBLOXPirateCannonScript.client.luau",
+   "class": "LocalScript",
+   "bytes": 712,
+   "sha1": "61231aa9be8a7b74d0df56ae516177b2df1644d6"
+  },
+  {
+   "dm": "Workspace.Cannon_10.Barrel.CannonScript.CannonballScript",
+   "file": "src/Workspace/Cannon_10/Barrel/CannonScript/CannonballScript.server.luau",
+   "class": "Script",
+   "bytes": 1463,
+   "sha1": "338d20b1bafcfee18ba1ffccbdaaf43c696eb5ac"
+  },
+  {
+   "dm": "Workspace.Cannon_10.Barrel.CannonScript",
+   "file": "src/Workspace/Cannon_10/Barrel/CannonScript/init.server.luau",
+   "class": "Script",
+   "bytes": 2522,
+   "sha1": "ddb2594dc62ab4a987e17e7203181e8f48583ae4"
+  },
+  {
+   "dm": "Workspace.Cannon_11.Barrel.CannonScript.ROBLOXPirateCannonScript",
+   "file": "src/Workspace/Cannon_11/Barrel/CannonScript/ROBLOXPirateCannonScript.client.luau",
+   "class": "LocalScript",
+   "bytes": 712,
+   "sha1": "61231aa9be8a7b74d0df56ae516177b2df1644d6"
+  },
+  {
+   "dm": "Workspace.Cannon_11.Barrel.CannonScript.CannonballScript",
+   "file": "src/Workspace/Cannon_11/Barrel/CannonScript/CannonballScript.server.luau",
+   "class": "Script",
+   "bytes": 1463,
+   "sha1": "338d20b1bafcfee18ba1ffccbdaaf43c696eb5ac"
+  },
+  {
+   "dm": "Workspace.Cannon_11.Barrel.CannonScript",
+   "file": "src/Workspace/Cannon_11/Barrel/CannonScript/init.server.luau",
+   "class": "Script",
+   "bytes": 2522,
+   "sha1": "ddb2594dc62ab4a987e17e7203181e8f48583ae4"
+  },
+  {
+   "dm": "Workspace.Cannon_12.Barrel.CannonScript.ROBLOXPirateCannonScript",
+   "file": "src/Workspace/Cannon_12/Barrel/CannonScript/ROBLOXPirateCannonScript.client.luau",
+   "class": "LocalScript",
+   "bytes": 712,
+   "sha1": "61231aa9be8a7b74d0df56ae516177b2df1644d6"
+  },
+  {
+   "dm": "Workspace.Cannon_12.Barrel.CannonScript.CannonballScript",
+   "file": "src/Workspace/Cannon_12/Barrel/CannonScript/CannonballScript.server.luau",
+   "class": "Script",
+   "bytes": 1463,
+   "sha1": "338d20b1bafcfee18ba1ffccbdaaf43c696eb5ac"
+  },
+  {
+   "dm": "Workspace.Cannon_12.Barrel.CannonScript",
+   "file": "src/Workspace/Cannon_12/Barrel/CannonScript/init.server.luau",
+   "class": "Script",
+   "bytes": 2522,
+   "sha1": "ddb2594dc62ab4a987e17e7203181e8f48583ae4"
+  },
+  {
+   "dm": "Workspace.Cannon_13.Barrel.CannonScript.ROBLOXPirateCannonScript",
+   "file": "src/Workspace/Cannon_13/Barrel/CannonScript/ROBLOXPirateCannonScript.client.luau",
+   "class": "LocalScript",
+   "bytes": 712,
+   "sha1": "61231aa9be8a7b74d0df56ae516177b2df1644d6"
+  },
+  {
+   "dm": "Workspace.Cannon_13.Barrel.CannonScript.CannonballScript",
+   "file": "src/Workspace/Cannon_13/Barrel/CannonScript/CannonballScript.server.luau",
+   "class": "Script",
+   "bytes": 1463,
+   "sha1": "338d20b1bafcfee18ba1ffccbdaaf43c696eb5ac"
+  },
+  {
+   "dm": "Workspace.Cannon_13.Barrel.CannonScript",
+   "file": "src/Workspace/Cannon_13/Barrel/CannonScript/init.server.luau",
+   "class": "Script",
+   "bytes": 2522,
+   "sha1": "ddb2594dc62ab4a987e17e7203181e8f48583ae4"
+  },
+  {
+   "dm": "Workspace.Cannon_14.Barrel.CannonScript.ROBLOXPirateCannonScript",
+   "file": "src/Workspace/Cannon_14/Barrel/CannonScript/ROBLOXPirateCannonScript.client.luau",
+   "class": "LocalScript",
+   "bytes": 712,
+   "sha1": "61231aa9be8a7b74d0df56ae516177b2df1644d6"
+  },
+  {
+   "dm": "Workspace.Cannon_14.Barrel.CannonScript.CannonballScript",
+   "file": "src/Workspace/Cannon_14/Barrel/CannonScript/CannonballScript.server.luau",
+   "class": "Script",
+   "bytes": 1463,
+   "sha1": "338d20b1bafcfee18ba1ffccbdaaf43c696eb5ac"
+  },
+  {
+   "dm": "Workspace.Cannon_14.Barrel.CannonScript",
+   "file": "src/Workspace/Cannon_14/Barrel/CannonScript/init.server.luau",
+   "class": "Script",
+   "bytes": 2522,
+   "sha1": "ddb2594dc62ab4a987e17e7203181e8f48583ae4"
+  },
+  {
+   "dm": "Workspace.Cannon_15.Barrel.CannonScript.ROBLOXPirateCannonScript",
+   "file": "src/Workspace/Cannon_15/Barrel/CannonScript/ROBLOXPirateCannonScript.client.luau",
+   "class": "LocalScript",
+   "bytes": 712,
+   "sha1": "61231aa9be8a7b74d0df56ae516177b2df1644d6"
+  },
+  {
+   "dm": "Workspace.Cannon_15.Barrel.CannonScript.CannonballScript",
+   "file": "src/Workspace/Cannon_15/Barrel/CannonScript/CannonballScript.server.luau",
+   "class": "Script",
+   "bytes": 1463,
+   "sha1": "338d20b1bafcfee18ba1ffccbdaaf43c696eb5ac"
+  },
+  {
+   "dm": "Workspace.Cannon_15.Barrel.CannonScript",
+   "file": "src/Workspace/Cannon_15/Barrel/CannonScript/init.server.luau",
+   "class": "Script",
+   "bytes": 2522,
+   "sha1": "ddb2594dc62ab4a987e17e7203181e8f48583ae4"
+  },
+  {
+   "dm": "Workspace.PirateIsland.ProceduralGeneration.Dependencies.ConstructiveSolidGeometry",
+   "file": "src/Workspace/PirateIsland/ProceduralGeneration/Dependencies/ConstructiveSolidGeometry.luau",
+   "class": "ModuleScript",
+   "bytes": 8830,
+   "sha1": "934b574599851d14622193a28b6dcbff3bba309c"
+  },
+  {
+   "dm": "Workspace.PirateIsland.ProceduralGeneration.Dependencies.GeometryPrimitives",
+   "file": "src/Workspace/PirateIsland/ProceduralGeneration/Dependencies/GeometryPrimitives.luau",
+   "class": "ModuleScript",
+   "bytes": 1860,
+   "sha1": "5cc0c1b6e63e207fe4de2c23842dd9661e100b62"
+  },
+  {
+   "dm": "Workspace.PirateIsland.ProceduralGeneration.Dependencies.SmartObject",
+   "file": "src/Workspace/PirateIsland/ProceduralGeneration/Dependencies/SmartObject.luau",
+   "class": "ModuleScript",
+   "bytes": 6745,
+   "sha1": "bff28c7b09866b4047f050484bbca981fd814e4a"
+  },
+  {
+   "dm": "Workspace.PirateIsland.ProceduralGeneration.Dependencies.MathUtils",
+   "file": "src/Workspace/PirateIsland/ProceduralGeneration/Dependencies/MathUtils.luau",
+   "class": "ModuleScript",
+   "bytes": 10267,
+   "sha1": "461da1e39ca42775d49dbd13e2d9bd6f0f26ef94"
+  }
+ ]
+}

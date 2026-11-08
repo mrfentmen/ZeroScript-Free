@@ -1,0 +1,10 @@
+# StyLua config - read by luau_format and by anything else that runs stylua
+# from this folder. Matches the Roblox ecosystem convention (tabs, double
+# quotes) so agent-written scripts look like Studio-written ones.
+column_width = 100
+line_endings = "Unix"
+indent_type = "Tabs"
+indent_width = 4
+quote_style = "AutoPreferDouble"
+call_parentheses = "Always"
+collapse_simple_statement = "Never"

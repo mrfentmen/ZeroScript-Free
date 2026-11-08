@@ -2,6 +2,43 @@
 
 All notable changes to ZeroScript Free are documented here.
 
+## [Unreleased]
+
+### Added
+- **`export_place`** (studio server): copies every script in the open place to
+  `place/src/...` in Rojo layout with `sourcemap.json`, `default.project.json`
+  and `.luaurc`. `luau_check` and `audit_place` now resolve `require` and
+  `game.ReplicatedStorage.*` through that sourcemap instead of reporting them as
+  unresolved, and `git diff`/`git checkout` in `place/` give script-level change
+  review and undo that Studio's own history does not. `dry_run` reports changes
+  without writing; files whose instance was deleted are removed on the next run.
+- **`script_map`** (studio server): the module graph of the export - requires,
+  required-by, external/string requires and require cycles, plus entry points
+  nothing requires.
+- **`run_tests`** (studio server): runs Luau test modules from inside the place
+  in Edit mode (a ModuleScript returning a table of functions, or one function),
+  pcall per case, pass/fail per module. No playtest needed.
+- **`model_check`** (studio server): measures a model and reports zero-size
+  parts, a model below y=-50, all-`CanCollide=false` geometry, missing
+  `PrimaryPart`, a pivot far from the bounds centre, unanchored parts and
+  anchored parts with nothing within 2.5 studs below them.
+- **`web_read`** (new `web` server): fetches a page and returns readable text;
+  falls back to headless Chrome with a throwaway profile when the HTTP body is
+  an empty JavaScript shell. Gives Qwen/GLM (no web access) the same access to
+  Roblox docs and changelogs the other providers have.
+
+### Changed
+- **`luau_check` findings are bucketed before the verdict.** `unresolved` covers
+  module paths and definitions gaps, luau-lsp's own style lints and nil-possible
+  Instances are demoted to warnings, and only real type/syntax errors set
+  `ok=false`. Previously an 86-line free model came back as "ERRORS - do not
+  playtest yet" for 13 findings that were all checker artifacts, which sent the
+  agent off rewriting working code.
+- **`audit_place`** reports real errors, warnings, style and unresolved counts
+  separately, deduplicates identical scripts (a model pasted 15 times is checked
+  once and shown as `(x15)`), skips empty scripts quietly, and resolves modules
+  through the export when one exists.
+
 ## [1.5.5] - 2026-09-10
 
 ### Fixed

@@ -1,0 +1,12 @@
+# selene config - read by luau_check when no project-specific selene.toml is
+# closer to the source. std="roblox" loads the whole Roblox global surface
+# (game, workspace, Instance, task, warn, ...) so an "undefined variable" is a
+# real typo instead of every second line.
+std = "roblox"
+
+[rules]
+# Roblox code legitimately reuses short names (`part`, `cf`, `player`) in
+# nested scopes; warn, but do not treat it as an error.
+shadowing = "warn"
+# `_G` / `shared` are never the right answer in a real system.
+global_usage = "deny"
