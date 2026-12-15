@@ -21,3 +21,8 @@ vault/.obsidian/workspace*.json
 Thumbs.db
 desktop.ini
 __pycache__/
+
+# local tooling and third-party reference clones
+bin/
+refs/awesome-roblox/
+refs/awesome-roblox-1/

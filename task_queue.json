@@ -1,0 +1,38 @@
+{
+ "next_task": 2,
+ "next_note": 3,
+ "tasks": [
+  {
+   "id": 1,
+   "title": "Smoke test from bridge",
+   "detail": "",
+   "role": "",
+   "priority": "normal",
+   "created_by": "harness",
+   "created_at": "2026-11-08T09:52:14Z",
+   "created_ts": 1794131534.7606552,
+   "status": "done",
+   "claimed_by": "harness",
+   "claimed_at": null,
+   "claimed_ts": null,
+   "result": "smoke test - no work item",
+   "completed_at": "2026-11-08T09:52:39Z"
+  }
+ ],
+ "notes": [
+  {
+   "id": 1,
+   "at": "2026-11-08T09:52:14Z",
+   "agent": "harness",
+   "task_id": 1,
+   "text": "posted task #1: Smoke test from bridge"
+  },
+  {
+   "id": 2,
+   "at": "2026-11-08T09:52:39Z",
+   "agent": "harness",
+   "task_id": 1,
+   "text": "completed task #1: smoke test - no work item"
+  }
+ ]
+}

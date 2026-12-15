@@ -1,0 +1,3249 @@
+[
+ {
+  "path": "ServerScriptService.ServerBootstrap",
+  "class": "Script",
+  "lines": 167,
+  "ok": false,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 8,
+    "col": 18,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 9,
+    "col": 15,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 11,
+    "col": 21,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 11,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Key 'DataService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 31,
+    "code": "",
+    "message": "TypeError: Key 'PlayerService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 25,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 33,
+    "code": "",
+    "message": "TypeError: Key 'CurrencyService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 14,
+    "col": 21,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 14,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Key 'PlotService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 15,
+    "col": 22,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 15,
+    "col": 30,
+    "code": "",
+    "message": "TypeError: Key 'FruitService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 16,
+    "col": 24,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 16,
+    "col": 32,
+    "code": "",
+    "message": "TypeError: Key 'UpgradeService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 17,
+    "col": 21,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 17,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Key 'AreaService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 18,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 18,
+    "col": 37,
+    "code": "",
+    "message": "TypeError: Key 'MonetizationService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 19,
+    "col": 22,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 19,
+    "col": 30,
+    "code": "",
+    "message": "TypeError: Key 'WorldBuilder' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 41,
+    "col": 24,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Modules/SharedUtility"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 41,
+    "col": 32,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 42,
+    "col": 2,
+    "code": "",
+    "message": "TypeError: Key 'UpdateHUD' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 62,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Key 'UseJumpPower' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 75,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key 'CFrame' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 87,
+    "col": 5,
+    "code": "",
+    "message": "TypeError: Key 'CFrame' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 117,
+    "col": 1,
+    "code": "",
+    "message": "TypeError: Key 'RequestUpgrade' not found in external type 'Instance'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 122,
+    "col": 14,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 122,
+    "col": 14,
+    "code": "",
+    "message": "TypeError: Key 'FireClient' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 127,
+    "col": 1,
+    "code": "",
+    "message": "TypeError: Key 'RequestAreaUnlock' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 133,
+    "col": 1,
+    "code": "",
+    "message": "TypeError: Key 'RequestShopData' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 138,
+    "col": 1,
+    "code": "",
+    "message": "TypeError: Key 'RequestGetProfile' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 141,
+    "col": 24,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Modules/SharedUtility"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 141,
+    "col": 32,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 142,
+    "col": 2,
+    "code": "",
+    "message": "TypeError: Expected this to be 'nil', but got '{| Capacity: any, Cash: number, FruitsCarried: *error-type*, Inventory: any, JumpPower: any, MagnetRange: any, Multiplier: any, Rebirths: any, UnlockedAreas: any, UpgradeLevels: any, WalkSpeed: any |}'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 159,
+    "col": 1,
+    "code": "",
+    "message": "TypeError: Key 'RequestSellAll' not found in external type 'Instance'"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "ServerScriptService.Services.DataService",
+  "class": "ModuleScript",
+  "lines": 314,
+  "ok": false,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 20,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/GameConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 28,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 20,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/AreaConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 28,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 14,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/UpgradeConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 14,
+    "col": 31,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 76,
+    "col": 41,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 77,
+    "col": 45,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 78,
+    "col": 48,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 117,
+    "col": 40,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 118,
+    "col": 46,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 119,
+    "col": 48,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 120,
+    "col": 46,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 121,
+    "col": 46,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 127,
+    "col": 37,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 151,
+    "col": 16,
+    "code": "unused_variable",
+    "message": "buildSessionKey is defined, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 151,
+    "col": 16,
+    "code": "",
+    "message": "FunctionUnused: Function 'buildSessionKey' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 219,
+    "col": 50,
+    "code": "unused_variable",
+    "message": "isFinal is defined, but never used"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "ServerScriptService.Services.PlayerService",
+  "class": "ModuleScript",
+  "lines": 136,
+  "ok": false,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 5,
+    "col": 7,
+    "code": "unused_variable",
+    "message": "Players is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 5,
+    "col": 7,
+    "code": "",
+    "message": "LocalUnused: Variable 'Players' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 8,
+    "col": 20,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/GameConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 8,
+    "col": 28,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 9,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/UpgradeConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 9,
+    "col": 31,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 10,
+    "col": 28,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/MonetizationConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 10,
+    "col": 36,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 21,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Key 'DataService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 78,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Expected type table, got 'nil' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 79,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Expected type table, got 'nil' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 81,
+    "col": 15,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 84,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Expected type table, got 'nil' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 85,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Expected type table, got 'nil' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 87,
+    "col": 19,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 90,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Expected type table, got 'nil' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 91,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Expected type table, got 'nil' instead"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 101,
+    "col": 15,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 101,
+    "col": 15,
+    "code": "",
+    "message": "TypeError: Key 'Value' not found in external type 'Instance'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 103,
+    "col": 19,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 103,
+    "col": 19,
+    "code": "",
+    "message": "TypeError: Key 'Value' not found in external type 'Instance'"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "ServerScriptService.Services.CurrencyService",
+  "class": "ModuleScript",
+  "lines": 125,
+  "ok": false,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 9,
+    "col": 20,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/GameConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 9,
+    "col": 28,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 10,
+    "col": 21,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/FruitConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 10,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 11,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/UpgradeConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 11,
+    "col": 31,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 28,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/MonetizationConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 36,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 13,
+    "col": 7,
+    "code": "unused_variable",
+    "message": "SharedUtility is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 7,
+    "code": "",
+    "message": "ImportUnused: Import 'SharedUtility' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Modules/SharedUtility"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 31,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 15,
+    "col": 21,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 15,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 15,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Key 'DataService' not found in external type 'Instance'"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "ServerScriptService.Services.PlotService",
+  "class": "ModuleScript",
+  "lines": 274,
+  "ok": false,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 8,
+    "col": 20,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/GameConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 8,
+    "col": 28,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 10,
+    "col": 21,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 10,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 10,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Key 'DataService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 11,
+    "col": 25,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 11,
+    "col": 33,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 11,
+    "col": 33,
+    "code": "",
+    "message": "TypeError: Key 'CurrencyService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 31,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 31,
+    "code": "",
+    "message": "TypeError: Key 'PlayerService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 78,
+    "col": 8,
+    "code": "unused_variable",
+    "message": "crate is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 78,
+    "col": 8,
+    "code": "",
+    "message": "LocalUnused: Variable 'crate' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 124,
+    "col": 16,
+    "code": "",
+    "message": "TypeError: Expected this to be 'Folder', but got 'Instance?'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 127,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Expected type table, got 'nil' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 128,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Expected type table, got 'nil' instead"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 143,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "index is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 179,
+    "col": 18,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 180,
+    "col": 21,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 181,
+    "col": 17,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 183,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Key 'FireClient' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 186,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Key 'FireClient' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 195,
+    "col": 18,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 198,
+    "col": 24,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Modules/SharedUtility"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 198,
+    "col": 32,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 234,
+    "col": 6,
+    "code": "",
+    "message": "TypeError: Key 'CFrame' not found in external type 'Instance'"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "ServerScriptService.Services.FruitService",
+  "class": "ModuleScript",
+  "lines": 358,
+  "ok": false,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 9,
+    "col": 20,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/GameConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 9,
+    "col": 28,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 10,
+    "col": 21,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/FruitConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 10,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 11,
+    "col": 20,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/AreaConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 11,
+    "col": 28,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 21,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Modules/FruitVisual"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Modules/SharedUtility"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 31,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 15,
+    "col": 21,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 15,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 15,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Key 'DataService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 16,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 16,
+    "col": 31,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 16,
+    "col": 31,
+    "code": "",
+    "message": "TypeError: Key 'PlayerService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 17,
+    "col": 25,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 17,
+    "col": 33,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 17,
+    "col": 33,
+    "code": "",
+    "message": "TypeError: Key 'CurrencyService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 28,
+    "col": 7,
+    "code": "unused_variable",
+    "message": "gemHolder is defined, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 28,
+    "col": 7,
+    "code": "",
+    "message": "LocalUnused: Variable 'gemHolder' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 30,
+    "col": 7,
+    "code": "unused_variable",
+    "message": "goldenTimer is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 30,
+    "col": 7,
+    "code": "",
+    "message": "LocalUnused: Variable 'goldenTimer' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 37,
+    "col": 18,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 55,
+    "col": 18,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 101,
+    "col": 5,
+    "code": "",
+    "message": "TypeError: Key '_handleTouch' not found in table 'FruitService'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 105,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key '_handleTouch' not found in table 'FruitService'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 128,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Key '_serverBoostMultiplier' not found in table 'FruitService'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 148,
+    "col": 8,
+    "code": "unused_variable",
+    "message": "base is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 148,
+    "col": 8,
+    "code": "",
+    "message": "LocalUnused: Variable 'base' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 157,
+    "col": 24,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 164,
+    "col": 39,
+    "code": "",
+    "message": "TypeError: Expected this to be 'number', but got 'number | unknown'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 165,
+    "col": 98,
+    "code": "",
+    "message": "TypeError: Expected this to be 'number', but got 'number | unknown'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 185,
+    "col": 20,
+    "code": "",
+    "message": "TypeError: Key 'Position' not found in external type 'Instance'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 212,
+    "col": 20,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 215,
+    "col": 20,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 218,
+    "col": 18,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 250,
+    "col": 27,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 263,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Type 'number' does not have key 'Character'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 280,
+    "col": 35,
+    "code": "",
+    "message": "TypeError: Expected this to be 'Player', but got 'number'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 318,
+    "col": 16,
+    "code": "",
+    "message": "TypeError: Expected this to be 'Folder', but got 'Instance?'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 321,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Expected type table, got 'nil' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 322,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Expected type table, got 'nil' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 350,
+    "col": 16,
+    "code": "",
+    "message": "TypeError: Key '_handleTouch' not found in table 'FruitService'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 351,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Key 'Touched' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 352,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key '_handleTouch' not found in table 'FruitService'"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "ServerScriptService.Services.UpgradeService",
+  "class": "ModuleScript",
+  "lines": 147,
+  "ok": false,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 8,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/UpgradeConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 8,
+    "col": 31,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 9,
+    "col": 28,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/MonetizationConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 9,
+    "col": 36,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 11,
+    "col": 21,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 11,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 11,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Key 'DataService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 31,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 31,
+    "code": "",
+    "message": "TypeError: Key 'PlayerService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 25,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 33,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 33,
+    "code": "",
+    "message": "TypeError: Key 'CurrencyService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 21,
+    "col": 13,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 30,
+    "col": 18,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 33,
+    "col": 24,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Modules/SharedUtility"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 33,
+    "col": 32,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "ServerScriptService.Services.AreaService",
+  "class": "ModuleScript",
+  "lines": 151,
+  "ok": false,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 9,
+    "col": 20,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/AreaConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 9,
+    "col": 28,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 11,
+    "col": 21,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 11,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 11,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Key 'DataService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 31,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 31,
+    "code": "",
+    "message": "TypeError: Key 'PlayerService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 25,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 33,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 33,
+    "code": "",
+    "message": "TypeError: Key 'CurrencyService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 21,
+    "col": 13,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 36,
+    "col": 13,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 58,
+    "col": 32,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 60,
+    "col": 2,
+    "code": "",
+    "message": "TypeError: Key 'CFrame' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 93,
+    "col": 18,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 108,
+    "col": 14,
+    "code": "unused_variable",
+    "message": "area is assigned a value, but never used"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "ServerScriptService.Services.MonetizationService",
+  "class": "ModuleScript",
+  "lines": 131,
+  "ok": false,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 10,
+    "col": 28,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/MonetizationConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 10,
+    "col": 36,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 21,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Key 'DataService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 13,
+    "col": 7,
+    "code": "unused_variable",
+    "message": "CurrencyService is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 7,
+    "code": "",
+    "message": "ImportUnused: Import 'CurrencyService' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 25,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 33,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 33,
+    "code": "",
+    "message": "TypeError: Key 'CurrencyService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 14,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 14,
+    "col": 31,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 14,
+    "col": 31,
+    "code": "",
+    "message": "TypeError: Key 'PlayerService' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 21,
+    "col": 13,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 115,
+    "col": 42,
+    "code": "",
+    "message": "TypeError: Expected this to be 'Player', but got 'Player?'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 118,
+    "col": 14,
+    "code": "",
+    "message": "TypeError: Expected this to be 'Player', but got 'Player?'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 121,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 121,
+    "col": 37,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 121,
+    "col": 37,
+    "code": "",
+    "message": "TypeError: Key 'UpgradeService' not found in external type 'Instance'"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "ServerScriptService.World.WorldBuilder",
+  "class": "ModuleScript",
+  "lines": 501,
+  "ok": false,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 10,
+    "col": 20,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/AreaConfig"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 35,
+    "col": 16,
+    "code": "unused_variable",
+    "message": "makeWedge is defined, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 35,
+    "col": 16,
+    "code": "",
+    "message": "FunctionUnused: Function 'makeWedge' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 176,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 181,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 187,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 212,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 218,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 230,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 247,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 254,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 266,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 276,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 291,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 345,
+    "col": 8,
+    "code": "unused_variable",
+    "message": "leftPost is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 345,
+    "col": 8,
+    "code": "",
+    "message": "LocalUnused: Variable 'leftPost' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 346,
+    "col": 8,
+    "code": "unused_variable",
+    "message": "rightPost is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 346,
+    "col": 8,
+    "code": "",
+    "message": "LocalUnused: Variable 'rightPost' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 391,
+    "col": 14,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 393,
+    "col": 20,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Config.GameConfig",
+  "class": "ModuleScript",
+  "lines": 43,
+  "ok": true,
+  "verdict": "clean",
+  "findings": [],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Config.FruitConfig",
+  "class": "ModuleScript",
+  "lines": 160,
+  "ok": false,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 121,
+    "col": 10,
+    "code": "",
+    "message": "TypeError: Unknown type used in < comparison; consider adding a type annotation to 'a'"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Config.AreaConfig",
+  "class": "ModuleScript",
+  "lines": 64,
+  "ok": true,
+  "verdict": "clean",
+  "findings": [],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Config.UpgradeConfig",
+  "class": "ModuleScript",
+  "lines": 102,
+  "ok": true,
+  "verdict": "warnings only - safe to run, but fix the cheap ones",
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 84,
+    "col": 28,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 88,
+    "col": 28,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Config.MonetizationConfig",
+  "class": "ModuleScript",
+  "lines": 57,
+  "ok": false,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 53,
+    "col": 2,
+    "code": "",
+    "message": "TypeError: Expected this to be '{+ Id: T +}', but got 'nil'"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Modules.SharedUtility",
+  "class": "ModuleScript",
+  "lines": 60,
+  "ok": true,
+  "verdict": "clean",
+  "findings": [],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Modules.FruitVisual",
+  "class": "ModuleScript",
+  "lines": 151,
+  "ok": false,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 5,
+    "col": 21,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 5,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 5,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 5,
+    "col": 29,
+    "code": "",
+    "message": "TypeError: Key 'Config' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 145,
+    "col": 22,
+    "code": "",
+    "message": "TypeError: Expected this to be 'BasePart?', but got '(BasePart | Instance)?'"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Modules.Janitor",
+  "class": "ModuleScript",
+  "lines": 1000,
+  "ok": false,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 19,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 27,
+    "code": "",
+    "message": "TypeError: Key 'FastDefer' not found in external type 'LuaSourceContainer'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 17,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 25,
+    "code": "",
+    "message": "TypeError: Key 'Promise' not found in external type 'LuaSourceContainer'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 14,
+    "col": 22,
+    "code": "",
+    "message": "TypeError: Unknown type 'Promise.TypedPromise'"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Modules.Janitor.FastDefer",
+  "class": "ModuleScript",
+  "lines": 34,
+  "ok": true,
+  "verdict": "clean",
+  "findings": [],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Modules.Janitor.Promise",
+  "class": "ModuleScript",
+  "lines": 160,
+  "ok": false,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 5,
+    "col": 18,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 6,
+    "col": 25,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 6,
+    "col": 82,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 6,
+    "col": 82,
+    "code": "",
+    "message": "TypeError: Key 'Promise' not found in external type 'Instance'"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "StarterPlayer.StarterPlayerScripts.ClientBootstrap",
+  "class": "LocalScript",
+  "lines": 94,
+  "ok": false,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 8,
+    "col": 7,
+    "code": "unused_variable",
+    "message": "player is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 8,
+    "col": 7,
+    "code": "",
+    "message": "LocalUnused: Variable 'player' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 10,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 11,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 12,
+    "col": 24,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 32,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 14,
+    "col": 27,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 42,
+    "col": 2,
+    "code": "",
+    "message": "TypeError: Key 'RequestSellAll' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 46,
+    "col": 1,
+    "code": "",
+    "message": "TypeError: Key 'UpdateHUD' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 53,
+    "col": 1,
+    "code": "",
+    "message": "TypeError: Key 'NotifyPlayer' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 61,
+    "col": 1,
+    "code": "",
+    "message": "TypeError: Key 'PlayEffect' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 68,
+    "col": 1,
+    "code": "",
+    "message": "TypeError: Key 'ShopDataUpdated' not found in external type 'Instance'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 74,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "attempt is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 75,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Function only returns 1 value, but 2 are required here"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 76,
+    "col": 11,
+    "code": "",
+    "message": "TypeError: Key 'RequestGetProfile' not found in external type 'Instance'"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "StarterPlayer.StarterPlayerScripts.ClientModules.NotificationController",
+  "class": "ModuleScript",
+  "lines": 102,
+  "ok": false,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 55,
+    "col": 19,
+    "code": "roblox_manual_fromscale_or_fromoffset",
+    "message": "this UDim2.new call only sets scale, and can be simplified using UDim2.fromScale"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 75,
+    "col": 8,
+    "code": "unused_variable",
+    "message": "camera is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 75,
+    "col": 8,
+    "code": "",
+    "message": "LocalUnused: Variable 'camera' is never used; prefix with '_' to silence"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "StarterPlayer.StarterPlayerScripts.ClientModules.HUDController",
+  "class": "ModuleScript",
+  "lines": 247,
+  "ok": false,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 10,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Modules/SharedUtility"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 10,
+    "col": 31,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 22,
+    "col": 7,
+    "code": "unused_variable",
+    "message": "PANEL_LIGHT is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 22,
+    "col": 7,
+    "code": "",
+    "message": "LocalUnused: Variable 'PANEL_LIGHT' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 65,
+    "col": 58,
+    "code": "",
+    "message": "TypeError: Key 'PlayerGui' not found in external type 'Player'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 66,
+    "col": 19,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 184,
+    "col": 20,
+    "code": "roblox_manual_fromscale_or_fromoffset",
+    "message": "this UDim2.new call only sets scale, and can be simplified using UDim2.fromScale"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "StarterPlayer.StarterPlayerScripts.ClientModules.ShopController",
+  "class": "ModuleScript",
+  "lines": 358,
+  "ok": false,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 10,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Modules/SharedUtility"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 10,
+    "col": 31,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 11,
+    "col": 20,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/AreaConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 11,
+    "col": 28,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 16,
+    "col": 17,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 160,
+    "col": 18,
+    "code": "",
+    "message": "TypeError: Value of type 'Frame?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 181,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 181,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Key 'Text' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 182,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 182,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Key 'Text' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 190,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 190,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Key 'Text' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 194,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 194,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key 'Text' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 195,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 195,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key 'BackgroundColor3' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 196,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 196,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key 'Active' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 199,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 199,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key 'Text' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 201,
+    "col": 5,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 201,
+    "col": 5,
+    "code": "",
+    "message": "TypeError: Key 'BackgroundColor3' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 202,
+    "col": 5,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 202,
+    "col": 5,
+    "code": "",
+    "message": "TypeError: Key 'Active' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 204,
+    "col": 5,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 204,
+    "col": 5,
+    "code": "",
+    "message": "TypeError: Key 'BackgroundColor3' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 205,
+    "col": 5,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 205,
+    "col": 5,
+    "code": "",
+    "message": "TypeError: Key 'Active' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 210,
+    "col": 28,
+    "code": "",
+    "message": "TypeError: Expected this to be 'TextButton', but got 'Instance?'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 211,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 211,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Key 'MouseButton1Click' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 241,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 241,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Key 'Text' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 242,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 242,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Key 'Text' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 246,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 246,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key 'Text' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 247,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 247,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key 'Text' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 248,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 248,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key 'BackgroundColor3' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 249,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 249,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key 'Active' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 252,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 252,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key 'Text' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 253,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 253,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key 'Text' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 254,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 254,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key 'BackgroundColor3' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 255,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 255,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key 'Active' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 257,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 257,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key 'Text' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 258,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 258,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key 'Text' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 259,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 259,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key 'BackgroundColor3' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 260,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 260,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key 'Active' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 261,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 261,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key 'MouseButton1Click' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 281,
+    "col": 18,
+    "code": "",
+    "message": "TypeError: Value of type 'Frame?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 291,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 291,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Key 'Text' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 292,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 292,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Key 'Text' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 293,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 293,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Key 'Text' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 293,
+    "col": 98,
+    "code": "",
+    "message": "TypeError: Type \"StarterMeadow\" | *error-type* cannot be compared with \"TropicalBeach\""
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 295,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 295,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Key 'Text' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 296,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 297,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 297,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Key 'MouseButton1Click' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 305,
+    "col": 16,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 306,
+    "col": 24,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 311,
+    "col": 6,
+    "code": "",
+    "message": "TypeError: Key 'Text' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 312,
+    "col": 6,
+    "code": "",
+    "message": "TypeError: Key 'BackgroundColor3' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 313,
+    "col": 6,
+    "code": "",
+    "message": "TypeError: Key 'Active' not found in external type 'Instance'"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ },
+ {
+  "path": "StarterPlayer.StarterPlayerScripts.ClientModules.EffectsController",
+  "class": "ModuleScript",
+  "lines": 158,
+  "ok": false,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 9,
+    "col": 32,
+    "code": "",
+    "message": "TypeError: Unknown require: unsupported path"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 9,
+    "col": 40,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 9,
+    "col": 40,
+    "code": "",
+    "message": "TypeError: Key 'NotificationController' not found in external type 'Instance'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 20,
+    "col": 16,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 23,
+    "col": 33,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 24,
+    "col": 27,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 24,
+    "col": 48,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 55,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/FruitConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 55,
+    "col": 31,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 76,
+    "col": 24,
+    "code": "",
+    "message": "TypeError: Unknown require: game/ReplicatedStorage/Shared/Config/FruitConfig"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 76,
+    "col": 32,
+    "code": "",
+    "message": "TypeError: Key 'Shared' not found in external type 'ReplicatedStorage'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 142,
+    "col": 40,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 149,
+    "col": 2,
+    "code": "empty_if",
+    "message": "empty elseif block"
+   }
+  ],
+  "skipped": [],
+  "error": null
+ }
+]

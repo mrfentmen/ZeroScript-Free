@@ -1,0 +1,912 @@
+[
+ {
+  "path": "Workspace.Cutter.qShipManager",
+  "copies": 1,
+  "class": "Script",
+  "lines": 928,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 3,
+    "col": 7,
+    "code": "unused_variable",
+    "message": "HttpService is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 3,
+    "col": 7,
+    "code": "",
+    "message": "LocalUnused: Variable 'HttpService' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 6,
+    "col": 1,
+    "code": "",
+    "message": "DeprecatedApi: Function 'wait' is deprecated, use 'task.wait' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 41,
+    "col": 3,
+    "code": "",
+    "message": "DeprecatedApi: Function 'wait' is deprecated, use 'task.wait' instead"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 96,
+    "col": 17,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 177,
+    "col": 16,
+    "code": "unused_variable",
+    "message": "GetBricksWithIgnoreFunction is defined, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 177,
+    "col": 16,
+    "code": "",
+    "message": "FunctionUnused: Function 'GetBricksWithIgnoreFunction' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 284,
+    "col": 2,
+    "code": "empty_if",
+    "message": "empty else block"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 332,
+    "col": 16,
+    "code": "unused_variable",
+    "message": "BodyMomentOfInertia is defined, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 332,
+    "col": 16,
+    "code": "",
+    "message": "FunctionUnused: Function 'BodyMomentOfInertia' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 373,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Key 'unit' not found in external type 'Vector3'.  Did you mean 'Unit'?"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 454,
+    "col": 9,
+    "code": "unused_variable",
+    "message": "RelativeLookVector is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 454,
+    "col": 9,
+    "code": "",
+    "message": "LocalUnused: Variable 'RelativeLookVector' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 467,
+    "col": 6,
+    "code": "",
+    "message": "DeprecatedApi: Function 'delay' is deprecated, use 'task.delay' instead"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 468,
+    "col": 41,
+    "code": "deprecated",
+    "message": "this parameter is deprecated"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 480,
+    "col": 44,
+    "code": "deprecated",
+    "message": "this parameter is deprecated"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 517,
+    "col": 3,
+    "code": "",
+    "message": "DeprecatedApi: Function 'spawn' is deprecated, use 'task.spawn' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 540,
+    "col": 5,
+    "code": "",
+    "message": "DeprecatedApi: Function 'wait' is deprecated, use 'task.wait' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 575,
+    "col": 21,
+    "code": "",
+    "message": "SameLineStatement: A new statement is on the same line; add semi-colon on previous statement to silence"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 591,
+    "col": 49,
+    "code": "deprecated",
+    "message": "this parameter is deprecated"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 632,
+    "col": 9,
+    "code": "unused_variable",
+    "message": "BasePosition is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 632,
+    "col": 9,
+    "code": "",
+    "message": "LocalUnused: Variable 'BasePosition' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 679,
+    "col": 2,
+    "code": "",
+    "message": "DeprecatedApi: Function 'spawn' is deprecated, use 'task.spawn' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 686,
+    "col": 12,
+    "code": "",
+    "message": "DeprecatedApi: Function 'wait' is deprecated, use 'task.wait' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 711,
+    "col": 3,
+    "code": "",
+    "message": "DeprecatedApi: Function 'spawn' is deprecated, use 'task.spawn' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 730,
+    "col": 5,
+    "code": "",
+    "message": "DeprecatedApi: Function 'wait' is deprecated, use 'task.wait' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 746,
+    "col": 18,
+    "code": "",
+    "message": "SameLineStatement: A new statement is on the same line; add semi-colon on previous statement to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 766,
+    "col": 11,
+    "code": "",
+    "message": "DuplicateFunction: Duplicate function definition: 'SeatManager.GetActivePlayer' also defined on line 755"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 841,
+    "col": 21,
+    "code": "",
+    "message": "SameLineStatement: A new statement is on the same line; add semi-colon on previous statement to silence"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 851,
+    "col": 10,
+    "code": "unused_variable",
+    "message": "Delta is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 851,
+    "col": 10,
+    "code": "",
+    "message": "LocalUnused: Variable 'Delta' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 851,
+    "col": 18,
+    "code": "",
+    "message": "DeprecatedApi: Function 'wait' is deprecated, use 'task.wait' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 866,
+    "col": 13,
+    "code": "",
+    "message": "DeprecatedApi: Function 'wait' is deprecated, use 'task.wait' instead"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 877,
+    "col": 17,
+    "code": "unused_variable",
+    "message": "StartUpdate is defined, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 877,
+    "col": 17,
+    "code": "",
+    "message": "FunctionUnused: Function 'StartUpdate' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 921,
+    "col": 7,
+    "code": "unused_variable",
+    "message": "WeldManager is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 921,
+    "col": 7,
+    "code": "",
+    "message": "LocalUnused: Variable 'WeldManager' is never used; prefix with '_' to silence"
+   }
+  ],
+  "skipped": []
+ },
+ {
+  "path": "Workspace.Cutter.qShipManager.qShipManagerLocal",
+  "copies": 1,
+  "class": "LocalScript",
+  "lines": 206,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 24,
+    "col": 17,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 101,
+    "col": 3,
+    "code": "",
+    "message": "DeprecatedApi: Function 'wait' is deprecated, use 'task.wait' instead"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 133,
+    "col": 16,
+    "code": "unused_variable",
+    "message": "Make is defined, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 133,
+    "col": 16,
+    "code": "",
+    "message": "FunctionUnused: Function 'Make' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 142,
+    "col": 7,
+    "code": "unused_variable",
+    "message": "LocalPlayer is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 142,
+    "col": 7,
+    "code": "",
+    "message": "LocalUnused: Variable 'LocalPlayer' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 147,
+    "col": 2,
+    "code": "",
+    "message": "DeprecatedApi: Function 'wait' is deprecated, use 'task.wait' instead"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 150,
+    "col": 7,
+    "code": "unused_variable",
+    "message": "ControlEndedEvent is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 150,
+    "col": 7,
+    "code": "",
+    "message": "LocalUnused: Variable 'ControlEndedEvent' is never used; prefix with '_' to silence"
+   }
+  ],
+  "skipped": []
+ },
+ {
+  "path": "Workspace.Cutter.qShipManager.EasyConfiguration",
+  "copies": 1,
+  "class": "ModuleScript",
+  "lines": 149,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 5,
+    "col": 22,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 77,
+    "col": 8,
+    "code": "",
+    "message": "TypeError: Type boolean cannot be compared with \"string\""
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 77,
+    "col": 8,
+    "code": "",
+    "message": "ComparisonPrecedence: not X == Y is equivalent to (not X) == Y; consider using X ~= Y, or add parentheses to silence"
+   }
+  ],
+  "skipped": []
+ },
+ {
+  "path": "Workspace.Cutter.qShipManager.Type",
+  "copies": 1,
+  "class": "ModuleScript",
+  "lines": 193,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "error",
+    "line": 30,
+    "col": 22,
+    "code": "incorrect_standard_library_use",
+    "message": "standard library function `assert` requires 2 parameters, 1 passed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 31,
+    "col": 9,
+    "code": "unused_variable",
+    "message": "success is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 31,
+    "col": 9,
+    "code": "",
+    "message": "LocalUnused: Variable 'success' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "selene",
+    "severity": "error",
+    "line": 31,
+    "col": 33,
+    "code": "incorrect_standard_library_use",
+    "message": "standard library global `string` does not contain the field `dump`"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 31,
+    "col": 33,
+    "code": "",
+    "message": "TypeError: Key 'dump' not found in table 'typeof(string)'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 95,
+    "col": 26,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 106,
+    "col": 26,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 123,
+    "col": 47,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 123,
+    "col": 54,
+    "code": "deprecated",
+    "message": "standard library function `game.AllowedGearTypeChanged.connect` is deprecated"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 123,
+    "col": 54,
+    "code": "deprecated",
+    "message": "standard library function `game.AllowedGearTypeChanged.connect` is deprecated"
+   },
+   {
+    "tool": "selene",
+    "severity": "error",
+    "line": 123,
+    "col": 54,
+    "code": "incorrect_standard_library_use",
+    "message": "standard library function `game.AllowedGearTypeChanged.connect` is a method"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 123,
+    "col": 54,
+    "code": "",
+    "message": "TypeError: Key 'AllowedGearTypeChanged' not found in external type 'DataModel'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 127,
+    "col": 2,
+    "code": "",
+    "message": "ImplicitReturn: Function 'isASignal' can implicitly return no values even though there's an explicit return at line 126; add explicit return to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 142,
+    "col": 10,
+    "code": "",
+    "message": "TypeError: Key 'isAUDim2' not found in table 'lib'.  Did you mean 'isAUdim2'?"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 152,
+    "col": 3,
+    "code": "",
+    "message": "ImplicitReturn: Function 'getType' can implicitly return no values even though there's an explicit return at line 138; add explicit return to silence"
+   }
+  ],
+  "skipped": []
+ },
+ {
+  "path": "Workspace.Cannon.Barrel.CannonScript",
+  "copies": 15,
+  "class": "Script",
+  "lines": 86,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 1,
+    "col": 24,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 1,
+    "col": 24,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 1,
+    "col": 24,
+    "code": "",
+    "message": "TypeError: Key 'Configurations' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 3,
+    "col": 8,
+    "code": "",
+    "message": "TypeError: Key 'StarterPack' not found in external type 'DataModel'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 4,
+    "col": 2,
+    "code": "",
+    "message": "TypeError: Key 'ROBLOXPirateCannonScript' not found in external type 'LuaSourceContainer'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 4,
+    "col": 43,
+    "code": "",
+    "message": "TypeError: Key 'StarterPack' not found in external type 'DataModel'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 19,
+    "col": 36,
+    "code": "deprecated",
+    "message": "this parameter is deprecated"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 24,
+    "col": 37,
+    "code": "deprecated",
+    "message": "this parameter is deprecated"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 32,
+    "col": 35,
+    "code": "deprecated",
+    "message": "this parameter is deprecated"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 48,
+    "col": 1,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 48,
+    "col": 1,
+    "code": "",
+    "message": "TypeError: Key 'PirateCannonEvent' not found in external type 'Instance'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 54,
+    "col": 37,
+    "code": "deprecated",
+    "message": "this parameter is deprecated"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 57,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Key 'Debris' not found in external type 'DataModel'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 59,
+    "col": 39,
+    "code": "deprecated",
+    "message": "this parameter is deprecated"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 63,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Key 'Debris' not found in external type 'DataModel'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 65,
+    "col": 3,
+    "code": "",
+    "message": "DeprecatedApi: Function 'wait' is deprecated, use 'task.wait' instead"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 67,
+    "col": 43,
+    "code": "deprecated",
+    "message": "this parameter is deprecated"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 73,
+    "col": 25,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 73,
+    "col": 25,
+    "code": "",
+    "message": "TypeError: Key 'Position' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 73,
+    "col": 56,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 73,
+    "col": 56,
+    "code": "",
+    "message": "TypeError: Key 'Size' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 76,
+    "col": 28,
+    "code": "",
+    "message": "TypeError: Key 'CannonballScript' not found in external type 'LuaSourceContainer'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 83,
+    "col": 3,
+    "code": "",
+    "message": "DeprecatedApi: Function 'wait' is deprecated, use 'task.wait' instead"
+   }
+  ],
+  "skipped": []
+ },
+ {
+  "path": "Workspace.Cannon.Barrel.CannonScript.ROBLOXPirateCannonScript",
+  "copies": 15,
+  "class": "LocalScript",
+  "lines": 20,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 1,
+    "col": 16,
+    "code": "",
+    "message": "TypeError: Key 'Players' not found in external type 'DataModel'"
+   }
+  ],
+  "skipped": []
+ },
+ {
+  "path": "Workspace.Cannon.Barrel.CannonScript.CannonballScript",
+  "copies": 15,
+  "class": "Script",
+  "lines": 43,
+  "verdict": "ERRORS - do not playtest yet",
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 16,
+    "col": 40,
+    "code": "unused_variable",
+    "message": "hitDistance is defined, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 17,
+    "col": 8,
+    "code": "unused_variable",
+    "message": "character is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 17,
+    "col": 8,
+    "code": "",
+    "message": "LocalUnused: Variable 'character' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 21,
+    "col": 4,
+    "code": "",
+    "message": "ImplicitReturn: Function 'OnExplosionHit' can implicitly return no values even though there's an explicit return at line 18; add explicit return to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 21,
+    "col": 24,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 21,
+    "col": 24,
+    "code": "",
+    "message": "TypeError: Key 'Value' not found in external type 'Instance'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 25,
+    "col": 48,
+    "code": "deprecated",
+    "message": "this parameter is deprecated"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 26,
+    "col": 62,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 26,
+    "col": 62,
+    "code": "",
+    "message": "TypeError: Key 'Value' not found in external type 'Instance'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 27,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Key 'Debris' not found in external type 'DataModel'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 32,
+    "col": 37,
+    "code": "unused_variable",
+    "message": "other is defined, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 36,
+    "col": 26,
+    "code": "",
+    "message": "TypeError: Value of type 'Instance?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 36,
+    "col": 26,
+    "code": "",
+    "message": "TypeError: Key 'Value' not found in external type 'Instance'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 40,
+    "col": 8,
+    "code": "unused_variable",
+    "message": "connection is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 40,
+    "col": 8,
+    "code": "",
+    "message": "LocalUnused: Variable 'connection' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 40,
+    "col": 74,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 41,
+    "col": 2,
+    "code": "",
+    "message": "DeprecatedApi: Function 'wait' is deprecated, use 'task.wait' instead"
+   }
+  ],
+  "skipped": []
+ }
+]

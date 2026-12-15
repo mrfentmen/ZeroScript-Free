@@ -1,0 +1,370 @@
+[
+ {
+  "path": "ServerScriptService.Services.FruitService",
+  "lines": 358,
+  "unused": 6,
+  "style": 4,
+  "typeerr": 12,
+  "noise": 24,
+  "types": [
+   [
+    101,
+    "TypeError: Key '_handleTouch' not found in table 'FruitService'"
+   ],
+   [
+    105,
+    "TypeError: Key '_handleTouch' not found in table 'FruitService'"
+   ],
+   [
+    128,
+    "TypeError: Key '_serverBoostMultiplier' not found in table 'FruitService'"
+   ],
+   [
+    164,
+    "TypeError: Expected this to be 'number', but got 'number | unknown'"
+   ],
+   [
+    165,
+    "TypeError: Expected this to be 'number', but got 'number | unknown'"
+   ],
+   [
+    263,
+    "TypeError: Type 'number' does not have key 'Character'"
+   ],
+   [
+    280,
+    "TypeError: Expected this to be 'Player', but got 'number'"
+   ],
+   [
+    318,
+    "TypeError: Expected this to be 'Folder', but got 'Instance?'"
+   ],
+   [
+    321,
+    "TypeError: Expected type table, got 'nil' instead"
+   ],
+   [
+    322,
+    "TypeError: Expected type table, got 'nil' instead"
+   ],
+   [
+    350,
+    "TypeError: Key '_handleTouch' not found in table 'FruitService'"
+   ],
+   [
+    352,
+    "TypeError: Key '_handleTouch' not found in table 'FruitService'"
+   ]
+  ]
+ },
+ {
+  "path": "ServerScriptService.Services.PlayerService",
+  "lines": 136,
+  "unused": 2,
+  "style": 2,
+  "typeerr": 6,
+  "noise": 13,
+  "types": [
+   [
+    78,
+    "TypeError: Expected type table, got 'nil' instead"
+   ],
+   [
+    79,
+    "TypeError: Expected type table, got 'nil' instead"
+   ],
+   [
+    84,
+    "TypeError: Expected type table, got 'nil' instead"
+   ],
+   [
+    85,
+    "TypeError: Expected type table, got 'nil' instead"
+   ],
+   [
+    90,
+    "TypeError: Expected type table, got 'nil' instead"
+   ],
+   [
+    91,
+    "TypeError: Expected type table, got 'nil' instead"
+   ]
+  ]
+ },
+ {
+  "path": "StarterPlayer.StarterPlayerScripts.ClientModules.ShopController",
+  "lines": 358,
+  "unused": 0,
+  "style": 0,
+  "typeerr": 4,
+  "noise": 75,
+  "types": [
+   [
+    160,
+    "TypeError: Value of type 'Frame?' could be nil"
+   ],
+   [
+    210,
+    "TypeError: Expected this to be 'TextButton', but got 'Instance?'"
+   ],
+   [
+    281,
+    "TypeError: Value of type 'Frame?' could be nil"
+   ],
+   [
+    293,
+    "TypeError: Type \"StarterMeadow\" | *error-type* cannot be compared with \"TropicalBeach\""
+   ]
+  ]
+ },
+ {
+  "path": "ServerScriptService.Services.PlotService",
+  "lines": 274,
+  "unused": 3,
+  "style": 0,
+  "typeerr": 3,
+  "noise": 20,
+  "types": [
+   [
+    124,
+    "TypeError: Expected this to be 'Folder', but got 'Instance?'"
+   ],
+   [
+    127,
+    "TypeError: Expected type table, got 'nil' instead"
+   ],
+   [
+    128,
+    "TypeError: Expected type table, got 'nil' instead"
+   ]
+  ]
+ },
+ {
+  "path": "ServerScriptService.Services.MonetizationService",
+  "lines": 131,
+  "unused": 2,
+  "style": 0,
+  "typeerr": 2,
+  "noise": 15,
+  "types": [
+   [
+    115,
+    "TypeError: Expected this to be 'Player', but got 'Player?'"
+   ],
+   [
+    118,
+    "TypeError: Expected this to be 'Player', but got 'Player?'"
+   ]
+  ]
+ },
+ {
+  "path": "StarterPlayer.StarterPlayerScripts.ClientBootstrap",
+  "lines": 94,
+  "unused": 3,
+  "style": 0,
+  "typeerr": 1,
+  "noise": 11,
+  "types": [
+   [
+    75,
+    "TypeError: Function only returns 1 value, but 2 are required here"
+   ]
+  ]
+ },
+ {
+  "path": "StarterPlayer.StarterPlayerScripts.ClientModules.HUDController",
+  "lines": 247,
+  "unused": 2,
+  "style": 2,
+  "typeerr": 1,
+  "noise": 2,
+  "types": [
+   [
+    65,
+    "TypeError: Key 'PlayerGui' not found in external type 'Player'"
+   ]
+  ]
+ },
+ {
+  "path": "ServerScriptService.ServerBootstrap",
+  "lines": 167,
+  "unused": 0,
+  "style": 1,
+  "typeerr": 1,
+  "noise": 34,
+  "types": [
+   [
+    142,
+    "TypeError: Expected this to be 'nil', but got '{| Capacity: any, Cash: number, FruitsCarried: *error-type*, Inventory: any, JumpPower: any, MagnetRange: any, Multiplier: any, Rebirths: any, UnlockedAreas: any, UpgradeLevels: any, WalkSpeed: any |}'"
+   ]
+  ]
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Config.FruitConfig",
+  "lines": 160,
+  "unused": 0,
+  "style": 0,
+  "typeerr": 1,
+  "noise": 0,
+  "types": [
+   [
+    121,
+    "TypeError: Unknown type used in < comparison; consider adding a type annotation to 'a'"
+   ]
+  ]
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Config.MonetizationConfig",
+  "lines": 57,
+  "unused": 0,
+  "style": 0,
+  "typeerr": 1,
+  "noise": 0,
+  "types": [
+   [
+    53,
+    "TypeError: Expected this to be '{+ Id: T +}', but got 'nil'"
+   ]
+  ]
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Modules.FruitVisual",
+  "lines": 151,
+  "unused": 0,
+  "style": 0,
+  "typeerr": 1,
+  "noise": 4,
+  "types": [
+   [
+    145,
+    "TypeError: Expected this to be 'BasePart?', but got '(BasePart | Instance)?'"
+   ]
+  ]
+ },
+ {
+  "path": "ServerScriptService.World.WorldBuilder",
+  "lines": 501,
+  "unused": 17,
+  "style": 2,
+  "typeerr": 0,
+  "noise": 1,
+  "types": []
+ },
+ {
+  "path": "ServerScriptService.Services.DataService",
+  "lines": 314,
+  "unused": 3,
+  "style": 9,
+  "typeerr": 0,
+  "noise": 6,
+  "types": []
+ },
+ {
+  "path": "StarterPlayer.StarterPlayerScripts.ClientModules.NotificationController",
+  "lines": 102,
+  "unused": 2,
+  "style": 1,
+  "typeerr": 0,
+  "noise": 0,
+  "types": []
+ },
+ {
+  "path": "ServerScriptService.Services.CurrencyService",
+  "lines": 125,
+  "unused": 2,
+  "style": 0,
+  "typeerr": 0,
+  "noise": 13,
+  "types": []
+ },
+ {
+  "path": "ServerScriptService.Services.AreaService",
+  "lines": 151,
+  "unused": 1,
+  "style": 1,
+  "typeerr": 0,
+  "noise": 15,
+  "types": []
+ },
+ {
+  "path": "StarterPlayer.StarterPlayerScripts.ClientModules.EffectsController",
+  "lines": 158,
+  "unused": 0,
+  "style": 6,
+  "typeerr": 0,
+  "noise": 7,
+  "types": []
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Config.UpgradeConfig",
+  "lines": 102,
+  "unused": 0,
+  "style": 2,
+  "typeerr": 0,
+  "noise": 0,
+  "types": []
+ },
+ {
+  "path": "ServerScriptService.Services.UpgradeService",
+  "lines": 147,
+  "unused": 0,
+  "style": 0,
+  "typeerr": 0,
+  "noise": 17,
+  "types": []
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Config.GameConfig",
+  "lines": 43,
+  "unused": 0,
+  "style": 0,
+  "typeerr": 0,
+  "noise": 0,
+  "types": []
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Config.AreaConfig",
+  "lines": 64,
+  "unused": 0,
+  "style": 0,
+  "typeerr": 0,
+  "noise": 0,
+  "types": []
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Modules.SharedUtility",
+  "lines": 60,
+  "unused": 0,
+  "style": 0,
+  "typeerr": 0,
+  "noise": 0,
+  "types": []
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Modules.Janitor",
+  "lines": 1000,
+  "unused": 0,
+  "style": 0,
+  "typeerr": 0,
+  "noise": 5,
+  "types": []
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Modules.Janitor.FastDefer",
+  "lines": 34,
+  "unused": 0,
+  "style": 0,
+  "typeerr": 0,
+  "noise": 0,
+  "types": []
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Modules.Janitor.Promise",
+  "lines": 160,
+  "unused": 0,
+  "style": 0,
+  "typeerr": 0,
+  "noise": 4,
+  "types": []
+ }
+]

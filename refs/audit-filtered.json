@@ -1,0 +1,958 @@
+[
+ {
+  "path": "ServerScriptService.ServerBootstrap",
+  "lines": 167,
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 122,
+    "col": 14,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 142,
+    "col": 2,
+    "code": "",
+    "message": "TypeError: Expected this to be 'nil', but got '{| Capacity: any, Cash: number, FruitsCarried: *error-type*, Inventory: any, JumpPower: any, MagnetRange: any, Multiplier: any, Rebirths: any, UnlockedAreas: any, UpgradeLevels: any, WalkSpeed: any |}'"
+   }
+  ]
+ },
+ {
+  "path": "ServerScriptService.Services.DataService",
+  "lines": 314,
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 76,
+    "col": 41,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 77,
+    "col": 45,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 78,
+    "col": 48,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 117,
+    "col": 40,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 118,
+    "col": 46,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 119,
+    "col": 48,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 120,
+    "col": 46,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 121,
+    "col": 46,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 127,
+    "col": 37,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 151,
+    "col": 16,
+    "code": "unused_variable",
+    "message": "buildSessionKey is defined, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 151,
+    "col": 16,
+    "code": "",
+    "message": "FunctionUnused: Function 'buildSessionKey' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 219,
+    "col": 50,
+    "code": "unused_variable",
+    "message": "isFinal is defined, but never used"
+   }
+  ]
+ },
+ {
+  "path": "ServerScriptService.Services.PlayerService",
+  "lines": 136,
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 5,
+    "col": 7,
+    "code": "unused_variable",
+    "message": "Players is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 5,
+    "col": 7,
+    "code": "",
+    "message": "LocalUnused: Variable 'Players' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 78,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Expected type table, got 'nil' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 79,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Expected type table, got 'nil' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 84,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Expected type table, got 'nil' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 85,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Expected type table, got 'nil' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 90,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Expected type table, got 'nil' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 91,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Expected type table, got 'nil' instead"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 101,
+    "col": 15,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 103,
+    "col": 19,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   }
+  ]
+ },
+ {
+  "path": "ServerScriptService.Services.CurrencyService",
+  "lines": 125,
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 13,
+    "col": 7,
+    "code": "unused_variable",
+    "message": "SharedUtility is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 7,
+    "code": "",
+    "message": "ImportUnused: Import 'SharedUtility' is never used; prefix with '_' to silence"
+   }
+  ]
+ },
+ {
+  "path": "ServerScriptService.Services.PlotService",
+  "lines": 274,
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 78,
+    "col": 8,
+    "code": "unused_variable",
+    "message": "crate is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 78,
+    "col": 8,
+    "code": "",
+    "message": "LocalUnused: Variable 'crate' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 124,
+    "col": 16,
+    "code": "",
+    "message": "TypeError: Expected this to be 'Folder', but got 'Instance?'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 127,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Expected type table, got 'nil' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 128,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Expected type table, got 'nil' instead"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 143,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "index is assigned a value, but never used"
+   }
+  ]
+ },
+ {
+  "path": "ServerScriptService.Services.FruitService",
+  "lines": 358,
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 28,
+    "col": 7,
+    "code": "unused_variable",
+    "message": "gemHolder is defined, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 28,
+    "col": 7,
+    "code": "",
+    "message": "LocalUnused: Variable 'gemHolder' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 30,
+    "col": 7,
+    "code": "unused_variable",
+    "message": "goldenTimer is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 30,
+    "col": 7,
+    "code": "",
+    "message": "LocalUnused: Variable 'goldenTimer' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 101,
+    "col": 5,
+    "code": "",
+    "message": "TypeError: Key '_handleTouch' not found in table 'FruitService'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 105,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key '_handleTouch' not found in table 'FruitService'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 128,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Key '_serverBoostMultiplier' not found in table 'FruitService'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 148,
+    "col": 8,
+    "code": "unused_variable",
+    "message": "base is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 148,
+    "col": 8,
+    "code": "",
+    "message": "LocalUnused: Variable 'base' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 157,
+    "col": 24,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 164,
+    "col": 39,
+    "code": "",
+    "message": "TypeError: Expected this to be 'number', but got 'number | unknown'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 165,
+    "col": 98,
+    "code": "",
+    "message": "TypeError: Expected this to be 'number', but got 'number | unknown'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 212,
+    "col": 20,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 215,
+    "col": 20,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 250,
+    "col": 27,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 263,
+    "col": 23,
+    "code": "",
+    "message": "TypeError: Type 'number' does not have key 'Character'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 280,
+    "col": 35,
+    "code": "",
+    "message": "TypeError: Expected this to be 'Player', but got 'number'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 318,
+    "col": 16,
+    "code": "",
+    "message": "TypeError: Expected this to be 'Folder', but got 'Instance?'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 321,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Expected type table, got 'nil' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 322,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Expected type table, got 'nil' instead"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 350,
+    "col": 16,
+    "code": "",
+    "message": "TypeError: Key '_handleTouch' not found in table 'FruitService'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 352,
+    "col": 4,
+    "code": "",
+    "message": "TypeError: Key '_handleTouch' not found in table 'FruitService'"
+   }
+  ]
+ },
+ {
+  "path": "ServerScriptService.Services.AreaService",
+  "lines": 151,
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 58,
+    "col": 32,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 108,
+    "col": 14,
+    "code": "unused_variable",
+    "message": "area is assigned a value, but never used"
+   }
+  ]
+ },
+ {
+  "path": "ServerScriptService.Services.MonetizationService",
+  "lines": 131,
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 13,
+    "col": 7,
+    "code": "unused_variable",
+    "message": "CurrencyService is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 13,
+    "col": 7,
+    "code": "",
+    "message": "ImportUnused: Import 'CurrencyService' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 115,
+    "col": 42,
+    "code": "",
+    "message": "TypeError: Expected this to be 'Player', but got 'Player?'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 118,
+    "col": 14,
+    "code": "",
+    "message": "TypeError: Expected this to be 'Player', but got 'Player?'"
+   }
+  ]
+ },
+ {
+  "path": "ServerScriptService.World.WorldBuilder",
+  "lines": 501,
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 35,
+    "col": 16,
+    "code": "unused_variable",
+    "message": "makeWedge is defined, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 35,
+    "col": 16,
+    "code": "",
+    "message": "FunctionUnused: Function 'makeWedge' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 176,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 181,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 187,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 212,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 218,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 230,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 247,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 254,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 266,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 276,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 291,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "i is assigned a value, but never used"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 345,
+    "col": 8,
+    "code": "unused_variable",
+    "message": "leftPost is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 345,
+    "col": 8,
+    "code": "",
+    "message": "LocalUnused: Variable 'leftPost' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 346,
+    "col": 8,
+    "code": "unused_variable",
+    "message": "rightPost is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 346,
+    "col": 8,
+    "code": "",
+    "message": "LocalUnused: Variable 'rightPost' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 391,
+    "col": 14,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 393,
+    "col": 20,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   }
+  ]
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Config.FruitConfig",
+  "lines": 160,
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 121,
+    "col": 10,
+    "code": "",
+    "message": "TypeError: Unknown type used in < comparison; consider adding a type annotation to 'a'"
+   }
+  ]
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Config.UpgradeConfig",
+  "lines": 102,
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 84,
+    "col": 28,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 88,
+    "col": 28,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   }
+  ]
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Config.MonetizationConfig",
+  "lines": 57,
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 53,
+    "col": 2,
+    "code": "",
+    "message": "TypeError: Expected this to be '{+ Id: T +}', but got 'nil'"
+   }
+  ]
+ },
+ {
+  "path": "ReplicatedStorage.Shared.Modules.FruitVisual",
+  "lines": 151,
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 145,
+    "col": 22,
+    "code": "",
+    "message": "TypeError: Expected this to be 'BasePart?', but got '(BasePart | Instance)?'"
+   }
+  ]
+ },
+ {
+  "path": "StarterPlayer.StarterPlayerScripts.ClientBootstrap",
+  "lines": 94,
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 8,
+    "col": 7,
+    "code": "unused_variable",
+    "message": "player is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 8,
+    "col": 7,
+    "code": "",
+    "message": "LocalUnused: Variable 'player' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 74,
+    "col": 6,
+    "code": "unused_variable",
+    "message": "attempt is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 75,
+    "col": 3,
+    "code": "",
+    "message": "TypeError: Function only returns 1 value, but 2 are required here"
+   }
+  ]
+ },
+ {
+  "path": "StarterPlayer.StarterPlayerScripts.ClientModules.NotificationController",
+  "lines": 102,
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 55,
+    "col": 19,
+    "code": "roblox_manual_fromscale_or_fromoffset",
+    "message": "this UDim2.new call only sets scale, and can be simplified using UDim2.fromScale"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 75,
+    "col": 8,
+    "code": "unused_variable",
+    "message": "camera is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 75,
+    "col": 8,
+    "code": "",
+    "message": "LocalUnused: Variable 'camera' is never used; prefix with '_' to silence"
+   }
+  ]
+ },
+ {
+  "path": "StarterPlayer.StarterPlayerScripts.ClientModules.HUDController",
+  "lines": 247,
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 22,
+    "col": 7,
+    "code": "unused_variable",
+    "message": "PANEL_LIGHT is assigned a value, but never used"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 22,
+    "col": 7,
+    "code": "",
+    "message": "LocalUnused: Variable 'PANEL_LIGHT' is never used; prefix with '_' to silence"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 65,
+    "col": 58,
+    "code": "",
+    "message": "TypeError: Key 'PlayerGui' not found in external type 'Player'"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 66,
+    "col": 19,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 184,
+    "col": 20,
+    "code": "roblox_manual_fromscale_or_fromoffset",
+    "message": "this UDim2.new call only sets scale, and can be simplified using UDim2.fromScale"
+   }
+  ]
+ },
+ {
+  "path": "StarterPlayer.StarterPlayerScripts.ClientModules.ShopController",
+  "lines": 358,
+  "findings": [
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 160,
+    "col": 18,
+    "code": "",
+    "message": "TypeError: Value of type 'Frame?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 210,
+    "col": 28,
+    "code": "",
+    "message": "TypeError: Expected this to be 'TextButton', but got 'Instance?'"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 281,
+    "col": 18,
+    "code": "",
+    "message": "TypeError: Value of type 'Frame?' could be nil"
+   },
+   {
+    "tool": "luau-lsp",
+    "severity": "error",
+    "line": 293,
+    "col": 98,
+    "code": "",
+    "message": "TypeError: Type \"StarterMeadow\" | *error-type* cannot be compared with \"TropicalBeach\""
+   }
+  ]
+ },
+ {
+  "path": "StarterPlayer.StarterPlayerScripts.ClientModules.EffectsController",
+  "lines": 158,
+  "findings": [
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 20,
+    "col": 16,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 23,
+    "col": 33,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 24,
+    "col": 27,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 24,
+    "col": 48,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 142,
+    "col": 40,
+    "code": "multiple_statements",
+    "message": "only one statement per line is allowed"
+   },
+   {
+    "tool": "selene",
+    "severity": "warning",
+    "line": 149,
+    "col": 2,
+    "code": "empty_if",
+    "message": "empty elseif block"
+   }
+  ]
+ }
+]
