@@ -195,21 +195,53 @@ const ZSProvider = (() => {
     return t;
   }
 
-  // Non-reasoning reply text only: join the .markdown container(s). Reasoning
-  // renders outside .markdown, so this never sees tool blocks the model merely
-  // drafts while thinking.
+  // The reply container has been `.markdown` for years, but a redesign can rename
+  // it - and that failure is silent and TOTAL, unlike a broken selector anywhere
+  // else: the core reads an EMPTY reply, so it classifies the turn as plain prose,
+  // never executes the command, and never camouflages it. The user watches raw
+  // {"command": ...} JSON appear while the model repeats it forever, because it
+  // never receives a result. Exactly the symptom reported after the 2026-11
+  // ChatGPT rebuild, and the same class of bug as the composer lookup - so the
+  // same treatment: a chain that never depends on one class name.
+  const REPLY_FALLBACKS = [
+    ".markdown",
+    '[class*="markdown"]',
+    "[data-message-content]",
+  ];
+  let _replyWarned = false;
+  function replyNodes(item) {
+    if (!item || !item.querySelectorAll) return [];
+    for (const sel of REPLY_FALLBACKS) {
+      const ns = [...item.querySelectorAll(sel)];
+      if (ns.length) {
+        if (sel !== ".markdown" && !_replyWarned) {
+          _replyWarned = true;
+          diag("chatgpt.replyFallback", { sel });
+        }
+        return ns;
+      }
+    }
+    // Nothing matched: read the turn itself. ChatGPT's chrome (Copy, Regenerate,
+    // the model name) comes along for the ride, but a noisy read still RUNS the
+    // command, while an empty read discards it.
+    return [item];
+  }
+
+  // Non-reasoning reply text only: join the reply container(s). Reasoning renders
+  // outside them, so this never sees tool blocks the model merely drafts while
+  // thinking.
   function itemText(item) {
     if (!item) return "";
     if (isAssistantItem(item)) {
       // textWithout, never textContent - see the CodeMirror note there.
-      return [...item.querySelectorAll(S.reply)].map((m) => textWithout(m)).join("\n");
+      return replyNodes(item).map((m) => textWithout(m)).join("\n");
     }
     return textWithout(item);
   }
 
   function classifyText(item, excludeSel) {
     if (isAssistantItem(item)) {
-      return [...item.querySelectorAll(S.reply)]
+      return replyNodes(item)
         .filter((m) => !(excludeSel && m.closest(excludeSel)))
         .map((m) => textWithout(m, excludeSel)).join("\n");
     }
@@ -221,10 +253,83 @@ const ZSProvider = (() => {
   const assistantItems = () => allItems().filter(isAssistantItem);
   const assistantCount = () => assistantItems().length;
   const userCount = () => allItems().filter(isUserItem).length;
-  const getEditor = () => document.querySelector(S.editor);
+  // The composer is ChatGPT's most redesign-prone node, and a null editor is
+  // never cosmetic: placeBar() HIDES the whole bar on a null editor, and
+  // ensureComposerReady() refuses to start with "ChatGPT mode not ready". Those
+  // two symptoms together - no bar / bar appears but Start is refused - are what
+  // a composer rename produces. So the lookup is layered, cheapest first, and no
+  // single attribute has to survive the next redesign.
+  const EDITOR_FALLBACKS = [
+    "#prompt-textarea",
+    'div.ProseMirror[contenteditable="true"]',
+    'form [contenteditable="true"]',
+    "form textarea",
+    '[contenteditable="true"][data-lexical-editor="true"]',
+    // Last: any editable that is not explicitly disabled. Some editors ship
+    // contenteditable="plaintext-only", which the exact-match selectors above
+    // miss entirely.
+    'div[contenteditable]:not([contenteditable="false"])',
+  ];
+  const isShown = (el) => {
+    if (!el || !el.isConnected || !el.getBoundingClientRect) return false;
+    const r = el.getBoundingClientRect();
+    if (r.width < 40 || r.height < 8) return false;
+    try {
+      const cs = getComputedStyle(el);
+      if (cs.visibility === "hidden" || cs.display === "none" || cs.opacity === "0") return false;
+    } catch {}
+    return true;
+  };
+  // Deep query that also enters OPEN shadow roots: document.querySelectorAll
+  // cannot see through one, and a composer moved behind a shadow root would look
+  // exactly like "no editor at all".
+  function deepQueryAll(selector, root) {
+    const out = [];
+    const walk = (r) => {
+      try { out.push(...r.querySelectorAll(selector)); } catch {}
+      let all = [];
+      try { all = r.querySelectorAll("*"); } catch {}
+      for (const el of all) if (el.shadowRoot) walk(el.shadowRoot);
+    };
+    walk(root || document);
+    return out;
+  }
+  // Last resort: the composer is the visible editor nearest the BOTTOM of the
+  // page (every chat site puts it there), so pick by geometry rather than by a
+  // name ChatGPT is free to change. Cached and throttled because getEditor() is
+  // called once per animation frame by placeBar(); a full scan must not repeat.
+  let _edCache = null, _edScanAt = 0, _edSel = null;
+  function resolveEditor() {
+    let firstMatch = null;
+    for (const sel of EDITOR_FALLBACKS) {
+      const el = document.querySelector(sel);
+      if (!el) continue;
+      if (isShown(el)) return { el, sel };
+      if (!firstMatch) firstMatch = { el, sel }; // present but not laid out yet
+    }
+    if (firstMatch) return firstMatch;
+    if (_edCache && isShown(_edCache)) return { el: _edCache, sel: _edSel || "cache" };
+    const now = Date.now();
+    if (now - _edScanAt < 500) return { el: null, sel: null };
+    _edScanAt = now;
+    const cands = deepQueryAll('[contenteditable]:not([contenteditable="false"]), textarea, [role="textbox"]')
+      .filter((el) => isShown(el) && el.closest && !el.closest("#zs-root") &&
+        !el.closest("[data-message-author-role]") && el.getBoundingClientRect().width > 120);
+    let best = null, bestBottom = -1;
+    for (const el of cands) {
+      const bottom = el.getBoundingClientRect().bottom;
+      if (bottom > bestBottom) { bestBottom = bottom; best = el; }
+    }
+    _edCache = best;
+    _edSel = best ? (best.tagName.toLowerCase() + (best.id ? "#" + best.id : "")) : null;
+    return { el: best, sel: _edSel };
+  }
+  const getEditor = () => resolveEditor().el;
+  const isTextField = (el) => !!el && /^(TEXTAREA|INPUT)$/.test(el.tagName);
   const editorText = () => {
     const e = getEditor();
-    return e ? e.textContent || "" : "";
+    if (!e) return "";
+    return isTextField(e) ? (e.value || "") : (e.textContent || "");
   };
 
   const lastAssistant = () => {
@@ -308,16 +413,21 @@ const ZSProvider = (() => {
   function barMount() {
     const ed = getEditor();
     if (!ed) return null;
-    const box = ed.closest("[class*='composer-surface']");
+    // The rounded surface is where the bar belongs, but a redesign may rename its
+    // class. Fall back to the composer's <form> and mount ABOVE the editor then,
+    // so we never claim a grid cell the site doesn't define.
+    const surface = ed.closest("[class*='composer-surface']");
+    const box = surface || ed.closest("form") || ed.parentElement;
     if (!box) return null;
+    // Skip our own bar if already mounted, otherwise we'd insert it before itself.
+    let before = box.firstElementChild;
+    if (before && before.id === "zs-bar") before = before.nextElementSibling;
+    if (!surface) return { parent: box, before, inside: false };
     const area = topArea(box);
     if (area) {
       const bar = document.getElementById("zs-bar");
       if (bar && bar.style.gridArea !== area) bar.style.gridArea = area;
     }
-    // Skip our own bar if already mounted, otherwise we'd insert it before itself.
-    let before = box.firstElementChild;
-    if (before && before.id === "zs-bar") before = before.nextElementSibling;
     return { parent: box, before, inside: true };
   }
 
@@ -329,7 +439,12 @@ const ZSProvider = (() => {
     _locked = on;
     const ed = getEditor();
     if (!ed) return;
-    ed.setAttribute("contenteditable", on ? "false" : "true");
+    if (isTextField(ed)) {
+      if (on) ed.setAttribute("readonly", "");
+      else ed.removeAttribute("readonly");
+    } else {
+      ed.setAttribute("contenteditable", on ? "false" : "true");
+    }
     if (on) ed.setAttribute("data-zs-locked", "1");
     else ed.removeAttribute("data-zs-locked");
   }
@@ -343,10 +458,29 @@ const ZSProvider = (() => {
   // sendButton() cheerfully returns the stop square and every guarded click is
   // refused. That is exactly what stranded a tool result in the composer and
   // raised "ChatGPT did not accept the injected message after 4 attempts".
-  const isStopBtn = (b) => !!b && b.getAttribute("data-testid") === "stop-button";
+  // Stop is recognised by ROLE even if the testid is gone: the control keeps its
+  // place and flips its label to "Stop …" / "Arrêter …" / "Interrompre …".
+  const STOP_LABEL = /stop|arr[êe]ter|interrompre|停止|中止|取消/i;
+  const SEND_LABEL = /^(send|send message|envoyer|enviar|invia|senden|送信|发送|gửi)\b/i;
+  const isStopBtn = (b) => !!b && (
+    b.getAttribute("data-testid") === "stop-button" ||
+    STOP_LABEL.test(b.getAttribute("aria-label") || b.title || "")
+  );
   const submitButton = () => {
     const b = document.querySelector(S.submitBtn);
-    return b && b.offsetParent !== null ? b : null;
+    if (b && b.offsetParent !== null) return b;
+    // Generic fallback: the id/testid were renamed. The submit control lives in
+    // the composer, so search there and accept the first send/stop-labelled
+    // button - the same node covers both roles.
+    const ed = getEditor();
+    const scope = (ed && (ed.closest("form") || ed.parentElement)) || document;
+    for (const c of scope.querySelectorAll("button")) {
+      if (c.offsetParent === null) continue;
+      const tid = c.getAttribute("data-testid") || "";
+      const label = (c.getAttribute("aria-label") || c.title || "").trim();
+      if (/(^|[-_])send|stop-button/i.test(tid) || SEND_LABEL.test(label) || STOP_LABEL.test(label)) return c;
+    }
+    return null;
   };
   const sendButton = () => {
     const b = submitButton();
@@ -448,7 +582,7 @@ const ZSProvider = (() => {
     try {
       const it = lastAssistant();
       if (!it) return { th: 0, rp: 0 };
-      const md = it.querySelector(S.reply);
+      const md = replyNodes(it)[0];
       return { th: 0, rp: md ? (md.textContent || "").length : 0 };
     } catch { return {}; }
   }
@@ -456,7 +590,7 @@ const ZSProvider = (() => {
   function readAssistant() {
     const item = lastAssistant();
     if (!item) return { present: false, reply: "", thinking: "", item: null };
-    const mds = [...item.querySelectorAll(S.reply)];
+    const mds = replyNodes(item);
     return {
       present: true,
       reply: mds.map((m) => textWithout(m, ".zs-chip")).join("\n").trim(),
@@ -589,6 +723,20 @@ const ZSProvider = (() => {
   // Typing is the ONLY path for injected sends: it is slower, but it produces a
   // real inline message instead of a file attachment (see pasteEditorText).
   async function setEditorText(ed, text) {
+    // A plain <textarea> (the generic composer fallback) is not contenteditable:
+    // execCommand is a no-op there, so write the value through the native setter
+    // React is actually subscribed to and fire the input event it listens for.
+    if (isTextField(ed)) {
+      const proto = ed.tagName === "TEXTAREA" ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
+      try {
+        const setter = Object.getOwnPropertyDescriptor(proto, "value").set;
+        setter.call(ed, text);
+      } catch {
+        ed.value = text;
+      }
+      ed.dispatchEvent(new Event("input", { bubbles: true }));
+      return;
+    }
     await typeEditorText(ed, text);
   }
 
@@ -597,7 +745,11 @@ const ZSProvider = (() => {
     if (!ed) throw new Error("ChatGPT input box not found");
     text = truncateForSend(text);
     const relock = _locked;
-    if (relock) ed.setAttribute("contenteditable", "true"); // injection needs it editable
+    // Injection needs the box editable again, whatever kind of box it is.
+    if (relock) {
+      if (isTextField(ed)) ed.removeAttribute("readonly");
+      else ed.setAttribute("contenteditable", "true");
+    }
     try {
       await setEditorText(ed, text);
       // Attach images LAST, right before the send click - see gemini.js/deepseek.js
@@ -633,7 +785,13 @@ const ZSProvider = (() => {
       ed.dispatchEvent(new KeyboardEvent("keydown", o));
       ed.dispatchEvent(new KeyboardEvent("keyup", o));
     } finally {
-      if (relock) { const e2 = getEditor(); if (e2) e2.setAttribute("contenteditable", "false"); }
+      if (relock) {
+        const e2 = getEditor();
+        if (e2) {
+          if (isTextField(e2)) e2.setAttribute("readonly", "");
+          else e2.setAttribute("contenteditable", "false");
+        }
+      }
     }
   }
 
@@ -644,9 +802,34 @@ const ZSProvider = (() => {
 
   // No site modes to enforce on ChatGPT (model picker is left to the user).
   function enforceComposer() { return { ready: true }; }
+  // The core ABORTS the start when this reports not-ready, so one null reading is
+  // not allowed to be the verdict: React unmounts and re-mounts the composer for
+  // a frame on navigation, on first paint, and when the app swaps layouts. Poll
+  // instead (DeepSeek's gate retries too), and record what was actually seen so a
+  // genuine selector mismatch shows up in #zs-diag-log with a cause, not just as
+  // "ChatGPT mode not ready".
   async function ensureComposerReady(reason) {
-    diag("mode_ready", { reason, provider: "chatgpt" });
-    return { ready: !!getEditor() };
+    let found = resolveEditor();
+    for (let i = 0; !found.el && i < 40; i++) {
+      await sleep(200);
+      found = resolveEditor();
+    }
+    const ce = document.querySelectorAll('[contenteditable]:not([contenteditable="false"])').length;
+    const ta = document.querySelectorAll("textarea").length;
+    diag("mode_ready", {
+      reason, provider: "chatgpt", ready: !!found.el,
+      sel: found.sel || null, path: location.pathname, ce, ta,
+      msgs: allItems().length,
+    });
+    // Carried into the core's banner so the failure explains itself on screen:
+    // the console is not always reachable (Chrome refuses pasted code until the
+    // user types "allow pasting"), and "mode not ready" alone cannot distinguish
+    // a slow page from a composer we genuinely do not recognise.
+    const detail = found.el ? "" :
+      `Diagnosis: no usable composer on ${location.pathname} ` +
+      `(${ce} editable, ${ta} textarea). If the page is still loading, wait a ` +
+      `second and press Start again.`;
+    return { ready: !!found.el, detail };
   }
 
   // ── Error / limit detection (site chrome only) ────────────────────────────
@@ -849,7 +1032,7 @@ const ZSProvider = (() => {
   const CMD_CLOSE = /###\s*END_(?:LUA|MCP_TOOL)\s*###/i;
 
   function findToolBlockSpot(item /*, chip */) {
-    const replies = [...item.querySelectorAll(S.reply)];
+    const replies = replyNodes(item);
     let hidAny = null;
     const hide = (el, mc) => {
       el.classList.add("zs-tool-hide");
@@ -944,7 +1127,7 @@ const ZSProvider = (() => {
       if (d) diag = d;
       // Version beacon: stamp the loaded build onto <html> so a reload can be
       // confirmed from the page (read document.documentElement.dataset.zsGptVer).
-      try { document.documentElement.setAttribute("data-zs-gpt-ver", "2026-08-13_cmtap+toolkey"); } catch {}
+      try { document.documentElement.setAttribute("data-zs-gpt-ver", "2026-11_composer-generic"); } catch {}
     },
     // turns
     allItems, isUserItem, isAssistantItem, itemText, classifyText,

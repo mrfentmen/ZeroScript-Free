@@ -636,10 +636,21 @@ _TRANSIENT_STUDIO_MARKERS = (
     "studio instance connected", "not connected to", "no studio instance",
 )
 
+# Last answer from probe_studio(), used only to decide whether the words above
+# describe a BLIP or the permanent state. None = unknown (keep the old retry).
+_STUDIO_STATE = {"app": None, "place": None}
+
 
 def _looks_like_transient_studio_drop(text):
     low = (text or "").lower()
-    return any(m in low for m in _TRANSIENT_STUDIO_MARKERS)
+    if not any(m in low for m in _TRANSIENT_STUDIO_MARKERS):
+        return False
+    # A drop can only be TRANSIENT if there was something to drop. When the last
+    # probe proved no Studio is attached, the same words are the PERMANENT
+    # answer: retrying sleeps 1.5s and logs the failure twice for every call.
+    # Measured live 2026-11-08: all 36 Roblox tools took ~1.5s each and returned
+    # "No Roblox Studio instances are connected" while Studio was closed.
+    return _STUDIO_STATE.get("app") is not False
 
 
 # ── config.json read / write (for extension-driven add/remove) ──────────────
@@ -1151,6 +1162,40 @@ class MCPManager:
         holder, real_name = entry
         return holder.call_tool(real_name, arguments, timeout)
 
+    def reload_config(self):
+        """Add servers that appeared in config.json since launch, drop removed ones.
+
+        config.json is read once at startup, so a server added by hand (or by a
+        release that ships a new one, e.g. `web`) was invisible until the whole
+        bridge process was restarted - `restart_mcp` only restarted the clients
+        it already knew about. That is exactly how `web_read` ended up
+        advertised in the docs but "unknown tool" live. Returns (added, removed).
+        """
+        servers = _read_config().get("mcpServers", {}) or {}
+        added, removed = [], []
+        for sid, spec in servers.items():
+            if sid in self.clients:
+                continue
+            self.clients[sid] = MCPClient(
+                sid, spec.get("command"), spec.get("args"), spec.get("env"))
+            added.append(sid)
+        for sid in list(self.clients):
+            if sid in servers or sid == PRIMARY_SERVER_ID:
+                continue
+            try:
+                self.clients[sid].stop()
+            except Exception:
+                pass
+            del self.clients[sid]
+            removed.append(sid)
+        for sid in added:
+            try:
+                self.clients[sid].start()
+            except Exception as e:
+                log(f"[{sid}] failed to start: {e}  (other servers continue)", "rd")
+        self.rebuild_index()
+        return added, removed
+
     def restart(self, server_id=None):
         targets = [self.clients[server_id]] if server_id and server_id in self.clients else list(self.clients.values())
         for client in targets:
@@ -1222,7 +1267,7 @@ def _probe_tool_text(tool):
         holder.call_lock.release()
 
 
-def probe_studio():
+def _probe_studio_uncached():
     """Two-level Studio connectivity. Returns {"app": x, "place": y} where each is
     True / False / None (None = unknown: probe tool missing or server busy).
       app   - a Roblox Studio instance is connected to the MCP server. False = Studio
@@ -1262,10 +1307,66 @@ def probe_studio():
     return {"app": True, "place": place}
 
 
+def probe_studio():
+    """probe_studio() with the verdict remembered for the retry heuristic.
+
+    _looks_like_transient_studio_drop() needs to know whether a Studio was
+    attached at all; without this the permanent "nothing is connected" text was
+    treated as a blip and every call paid a 1.5s retry.
+    """
+    st = _probe_studio_uncached()
+    _STUDIO_STATE.update(st)
+    return st
+
+
+def _single_studio_id():
+    """The id of the only connected Studio, or "" when none/several/unknown."""
+    text = _probe_tool_text(STUDIO_PROBE_TOOL)
+    if not text:
+        return ""
+    try:
+        studios = json.loads(text).get("studios") or []
+    except Exception:
+        return ""
+    if len(studios) != 1:
+        return ""
+    return str(studios[0].get("id") or "")
+
+
+def _with_studio_id(name, arguments):
+    """Fill in the studio_id every Roblox tool REQUIRES when the model omitted it.
+
+    Roblox's own schemas list `studio_id` as required on all 36 tools. Strong
+    models call `studio_state` first and carry the id; weaker browser models
+    (the ones that report "tool fails") routinely skip that step and then every
+    single call is rejected for a missing parameter. Filling it in is safe by
+    construction: we only ever supply the id of the ONE connected Studio, never
+    guess between several, and never override an id the model did pass.
+    """
+    if not isinstance(arguments, dict) or arguments.get("studio_id"):
+        return arguments
+    with mgr.index_lock:
+        entry = mgr.index.get(name)
+    if entry is None:
+        return arguments
+    holder, real_name = entry
+    if holder.id != PRIMARY_SERVER_ID:
+        return arguments
+    schema = next((t for t in (holder.tools_cache or [])
+                   if t.get("name") == real_name), None)
+    required = ((schema or {}).get("inputSchema") or {}).get("required") or []
+    if "studio_id" not in required:
+        return arguments
+    sid = _single_studio_id()
+    if not sid:
+        return arguments
+    return {**arguments, "studio_id": sid}
+
+
 def safe_call(name, arguments, timeout):
     """Never raises. Always returns a dict the extension can feed back to DeepSeek."""
     try:
-        result = mgr.call(name, arguments, timeout)
+        result = mgr.call(name, _with_studio_id(name, arguments), timeout)
         return {"ok": True, "text": result["text"], "images": result["images"]}
     except TimeoutError as e:
         return {"ok": False, "error": str(e), "kind": "timeout"}
@@ -1432,6 +1533,13 @@ async def handler(ws):
             elif mtype == "restart_mcp":
                 sid = msg.get("server")
                 try:
+                    # Pick up config.json edits first: a server added since launch
+                    # otherwise stays invisible no matter how often you restart.
+                    added, removed = await asyncio.to_thread(mgr.reload_config)
+                    if added:
+                        log(f"config reload: added {', '.join(added)}", "cy")
+                    if removed:
+                        log(f"config reload: removed {', '.join(removed)}", "yl")
                     await asyncio.to_thread(mgr.restart, sid)
                     ok, err = True, None
                 except Exception as e:

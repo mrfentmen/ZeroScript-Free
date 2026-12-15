@@ -1043,7 +1043,15 @@
     // (Studio closed / no place / MCP option disabled) - with an explanatory
     // text instead of a result. Surface it as a proper environment ERROR so the
     // model stops and tells the user, instead of treating it as tool output.
-    if (r.ok && /Unable to find an active Studio instance|previously active Studio has disconnected/i.test(r.text || "")) {
+    //
+    // The wording differs by path and ALL variants must be here:
+    //   "Unable to find an active Studio instance"           - execute_luau etc.
+    //   "previously active Studio has disconnected"          - place closed
+    //   "No Roblox Studio instances are connected. Ask..."    - EVERY tool when
+    //       nothing is attached (verified live 2026-11-08). Missing this one was
+    //       the bug: the model got the refusal as a green success and kept going.
+    //   "{\"ok\": false, \"error\": \"no Roblox Studio is connected..."  - ours
+    if (r.ok && /Unable to find an active Studio instance|previously active Studio has disconnected|No Roblox Studio instances are connected|no Roblox Studio is connected|doesn't have a place opened|no place opened/i.test(r.text || "")) {
       ui.banner("warn", "Roblox Studio is not connected",
         "Open your place in Roblox Studio and enable the MCP server (Assistant AI → … → Manage MCP Servers → Enable Studio as MCP Server), then try again.");
       return ZS.FEEDBACK.studioOffline;
@@ -1052,8 +1060,23 @@
     // whose text is just the complaint (e.g. "datamodel_type is required").
     // Re-shape those into a real ERROR so the model corrects the call instead
     // of misreading it as tool output.
-    if (r.ok && r.text && /^[\w .'"-]{0,60}\bis (required|not available|invalid)\b[\w .'"-]{0,80}$/i.test(r.text.trim())) {
-      return `ERROR calling '${name}': ${r.text.trim()}.\nA required or invalid parameter - check the command's parameters with list_commands, fix the call and retry.`;
+    // Two more shapes the Studio MCP reports as SUCCESS text:
+    //   "Missing required argument: code"        - the parameter check
+    //   "…ReadFileTool:55: Script not found at path: X" - a wrong script path
+    // Both used to land as green tool output, so the model retried the same
+    // broken call. The path one is the more damaging: script_read takes SLASH
+    // paths (ServerScriptService/Foo) while multi_edit and inspect_instance take
+    // dot-paths, so a model that copies the "dot-path" habit can never open the
+    // script it just wrote.
+    if (r.ok && r.text && (
+        /Missing required argument/i.test(r.text) ||
+        /Script not found at path|No script found at path/i.test(r.text) ||
+        /^[\w .'"-]{0,60}\bis (required|not available|invalid)\b[\w .'"-]{0,80}$/i.test(r.text.trim()))) {
+      const body = r.text.trim().split("\n").pop().trim();
+      const pathProblem = /Script not found at path|No script found at path/i.test(body);
+      return pathProblem
+        ? `ERROR calling '${name}': ${body}\nWrong script path. Use the SLASH form a search returns - "ServerScriptService/ShopService", not "ServerScriptService.ShopService" - then retry.`
+        : `ERROR calling '${name}': ${body}\nA required or invalid parameter - check the command's parameters with list_commands, fix the call and retry.`;
     }
     // The Roblox MCP also reports Luau PARSE/RUNTIME errors as a SUCCESS whose
     // text is the executor's own stack trace ("…ExecuteLuauTool:139: …
@@ -1843,8 +1866,12 @@
       const modeState = await P.ensureComposerReady("startup");
       if (!alive()) return;
       if (!modeState.ready) {
+        // A provider may append its own diagnosis (e.g. how many editable
+        // elements it could see) - "mode not ready" alone cannot separate a
+        // composer we do not recognise from a page that is still rendering.
         ui.banner("warn", `${P.displayName} mode not ready`,
-          `Could not switch ${P.displayName} to the required mode. Start a new chat or reload the page, then try again.`);
+          `Could not switch ${P.displayName} to the required mode. Start a new chat or reload the page, then try again.`
+          + (modeState.detail ? ` ${modeState.detail}` : ""));
         return;
       }
       const prompt = systemPrompt();

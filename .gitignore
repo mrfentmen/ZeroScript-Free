@@ -13,6 +13,9 @@ probe.py
 logs/
 devtools/
 
+# Obsidian UI state (per-machine window layout, not notes)
+vault/.obsidian/workspace*.json
+
 # System files
 .DS_Store
 Thumbs.db

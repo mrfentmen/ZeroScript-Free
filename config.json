@@ -23,6 +23,10 @@
     "web": {
       "command": "web_tools_mcp.py",
       "args": []
+    },
+    "notes": {
+      "command": "vault_mcp.py",
+      "args": []
     }
   }
 }

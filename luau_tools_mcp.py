@@ -60,6 +60,19 @@ def _which(name):
     return None
 
 
+def _safe_name(name):
+    """A bare file name for the scratch copy of the source.
+
+    `name` is a LABEL, not a path: audit_place hands over a DataModel path such
+    as "ServerScriptService/ShopService". Joining that straight into the temp
+    dir made open() fail with ENOENT (no such subdirectory there), and the
+    audit reported the script as unchecked - the whole place audited as "0
+    scripts" while one was silently skipped.
+    """
+    base = os.path.basename(str(name or "").replace("\\", "/")) or "snippet.luau"
+    return base if base.endswith((".lua", ".luau")) else base + ".luau"
+
+
 def _run(argv, stdin_text=None, cwd=None):
     """(rc, stdout, stderr). Never raises: a missing CLI is a finding, not a crash."""
     try:
@@ -174,7 +187,7 @@ def _selene(code, name, search):
     cfg = _project_cfg(search, "selene.toml")
     tmp = tempfile.mkdtemp(prefix="zs-luau-")
     try:
-        src = os.path.join(tmp, name if name.endswith((".lua", ".luau")) else name + ".luau")
+        src = os.path.join(tmp, _safe_name(name))
         with open(src, "w", encoding="utf-8") as f:
             f.write(code)
         argv = [exe, "--display-style=json2", "--no-summary"]
@@ -272,7 +285,7 @@ def _lsp(code, name, search, project=None, real_path=None):
                       "luau_tools_mcp.py or set ZS_LUAU_DEFS to enable type checking")
     tmp = tempfile.mkdtemp(prefix="zs-luau-")
     try:
-        src = os.path.join(tmp, name if name.endswith((".lua", ".luau")) else name + ".luau")
+        src = os.path.join(tmp, _safe_name(name))
         with open(src, "w", encoding="utf-8") as f:
             f.write(code)
         argv = [exe, "analyze", "--definitions=" + defs]

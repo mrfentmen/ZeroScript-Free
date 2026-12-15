@@ -26,6 +26,14 @@ All notable changes to ZeroScript Free are documented here.
   falls back to headless Chrome with a throwaway profile when the HTTP body is
   an empty JavaScript shell. Gives Qwen/GLM (no web access) the same access to
   Roblox docs and changelogs the other providers have.
+- **A shared note vault** (new `notes` server, `vault_mcp.py`): the agents'
+  long-term memory, as an ordinary Obsidian vault in `vault/`. `vault_search`,
+  `vault_read`, `vault_list`, `vault_links`, `vault_graph` and `vault_write` read
+  and write plain markdown, so a decision one tab records is inherited by the
+  next tab and readable by the human in Obsidian - no sync step, no API. Links
+  resolve Obsidian-style (`[[Note]]` by path or unique name), writes create
+  folders, and code spans/blocks never become graph edges. Ships with starter
+  notes: `Home`, `Studio/System Map`, `Studio/Known Issues`, `Studio/Backlog`.
 
 ### Changed
 - **`luau_check` findings are bucketed before the verdict.** `unresolved` covers

@@ -399,7 +399,13 @@ def tool_audit(a):
         try:
             d = json.loads(cr.get("text") or "{}")
         except ValueError:
-            failed.append({"path": row["path"], "error": "luau_check returned no JSON"})
+            # Keep the ACTUAL text in the error. Reporting only "returned no
+            # JSON" hid why the call failed (seen live: a real one-script place
+            # skipped with no diagnosis), and a skip the agent cannot see is a
+            # script the audit silently never checked.
+            failed.append({"path": row["path"],
+                           "error": ("luau_check returned no JSON: "
+                                     + (cr.get("text") or cr.get("error") or "")[:200])})
             continue
         fs = _classify(d.get("findings") or [])
         errs = [f for f in fs if f["severity"] == "error" and not f["unresolved"]]
@@ -1078,7 +1084,7 @@ local m = get(target)
 if not m then return { ok = false, error = "no instance at " .. target } end
 local parts = {}
 for _, d in ipairs(m:GetDescendants()) do
-	if d:IsA("BasePart") then table.insert(parts, d) end
+	if d:IsA("BasePart") and not d:IsA("Terrain") then table.insert(parts, d) end
 end
 if #parts == 0 then return { ok = false, error = "no BasePart inside " .. target } end
 local min = Vector3.new(math.huge, math.huge, math.huge)
